@@ -1,14 +1,14 @@
 :root {
   color-scheme: dark;
-  --bg: #0c1118;
-  --panel: #151e28;
-  --panel-deep: #101821;
-  --line: #34404a;
-  --ink: #f7edda;
-  --text: #e5e2da;
-  --muted: #b9c2cb;
-  --gold: #d9af6b;
-  --gold-hover: #f0cf96;
+  --bg: #000000;
+  --panel: #000000;
+  --panel-deep: #000000;
+  --line: #ffce00;
+  --ink: #ffffff;
+  --text: #ffffff;
+  --muted: #ffffff;
+  --gold: #ffd300;
+  --gold-hover: #ffea39;
   --head-font: "Noto Serif KR", "Noto Serif CJK KR", "Batang", "Nanum Myeongjo", Georgia, serif;
   --body-font: "Pretendard", "Noto Sans KR", "Noto Sans CJK KR", "Malgun Gothic", system-ui, sans-serif;
   --wrap: 1200px;
@@ -55,8 +55,8 @@ h1, h2, h3 { color: var(--ink); }
   position: sticky;
   top: 0;
   z-index: 10;
-  border-bottom: 1px solid #35302a;
-  background: #0d141def;
+  border-bottom: 1px solid #ffce00;
+  background: #000000ef;
   backdrop-filter: blur(14px);
 }
 .site-header-inner {
@@ -83,9 +83,9 @@ h1, h2, h3 { color: var(--ink); }
   width: 39px;
   height: 39px;
   color: var(--gold);
-  border: 1px solid #776246;
+  border: 1px solid #ffce00;
   border-radius: 50%;
-  box-shadow: inset 0 0 0 4px #d9af6b12;
+  box-shadow: inset 0 0 0 4px #ffd30012;
 }
 .site-brand-mark .site-icon { width: 25px; height: 25px; }
 .site-nav ul { display: flex; justify-content: center; gap: clamp(12px, 2.15vw, 30px); list-style: none; padding: 0; margin: 0; }
@@ -115,9 +115,9 @@ h1, h2, h3 { color: var(--ink); }
   min-height: 28px;
   width: fit-content;
   padding: .125rem .6rem;
-  border: 1px solid #66563e;
+  border: 1px solid #ffce00;
   border-radius: 3px;
-  background: #211c16;
+  background: #000000;
   color: var(--gold-hover);
   white-space: nowrap;
   font-size: .75rem;
@@ -134,7 +134,7 @@ h1, h2, h3 { color: var(--ink); }
   background: var(--panel);
   color: var(--ink);
 }
-.site-footer { padding: 36px 0; border-top: 1px solid var(--line); background: #0a0f15; color: var(--muted); }
+.site-footer { padding: 36px 0; border-top: 1px solid var(--line); background: #000000; color: var(--muted); }
 .site-footer-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: start; gap: 20px 30px; }
 .site-footer p { margin-top: 12px; font-size: .875rem; }
 .site-footer nav { display: flex; flex-wrap: wrap; column-gap: 18px; font-size: .875rem; }
@@ -156,10 +156,10 @@ h1, h2, h3 { color: var(--ink); }
   text-align: center;
   transition: background .18s ease, border-color .18s ease, color .18s ease;
 }
-.btn-primary { background: var(--gold); color: #121417; border-color: var(--gold); }
+.btn-primary { background: var(--gold); color: #000000; border-color: var(--gold); }
 .btn-primary:hover { background: var(--gold-hover); border-color: var(--gold-hover); }
-.btn-ghost { background: #101821e8; color: var(--ink); border-color: #8a7456; }
-.btn-ghost:hover { background: #283340; border-color: var(--gold-hover); }
+.btn-ghost { background: #000000e8; color: var(--ink); border-color: #ffce00; }
+.btn-ghost:hover { background: #000000; border-color: var(--gold-hover); }
 
 @media (max-width: 930px) {
   :root { --header-height: 64px; }
@@ -172,7 +172,7 @@ h1, h2, h3 { color: var(--ink); }
     inset-inline: 0;
     padding: 12px var(--gutter) 16px;
     border-bottom: 1px solid var(--line);
-    background: #101821;
+    background: #000000;
     box-shadow: 0 12px 24px #0008;
   }
   .site-header[data-open="true"] .site-nav { display: block; }
@@ -193,11 +193,11 @@ h1, h2, h3 { color: var(--ink); }
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
 
-.top-download { min-height:42px; display:inline-flex; align-items:center; gap:7px; padding-inline:14px; font-weight:700; font-size:.86rem; color:#ebc284; border:1px solid #8d6d43; background:linear-gradient(#2b241c,#191711); box-shadow:inset 0 0 0 2px #0d1116; }
+.top-download { min-height:42px; display:inline-flex; align-items:center; gap:7px; padding-inline:14px; font-weight:700; font-size:.86rem; color:#ffd300; border:1px solid #ffce00; background:linear-gradient(#000000,#000000); box-shadow:inset 0 0 0 2px #000000; }
 .top-download svg { width:18px; }
-.top-download:hover { border-color:#e7bc79; color:#fee6c2; }
+.top-download:hover { border-color:#ffce00; color:#ffd300; }
 .site-nav ul { gap:clamp(13px,1.9vw,31px); }
-.atlas-real { display:inline-block; color:#f0c984; text-decoration:underline; text-underline-offset:4px; margin-top:6px; }
+.atlas-real { display:inline-block; color:#ffd300; text-decoration:underline; text-underline-offset:4px; margin-top:6px; }
 @media(max-width:930px) {
  .site-header[data-open="true"] .site-nav { max-height:calc(100dvh - var(--header-height)); overflow:auto; }
 }

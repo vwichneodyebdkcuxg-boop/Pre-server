@@ -27,7 +27,7 @@
   margin: 0;
   padding: 0;
   border: 0;
-  background: #1d1815;
+  background: #000000;
   opacity: 0;
   pointer-events: none;
   transition: opacity .4s cubic-bezier(.22, .61, .36, 1);
@@ -57,14 +57,14 @@
 .home-burn-poster::before {
   inset: 0;
   background:
-    linear-gradient(7deg, #100c09ea 0%, #100c0978 28%, transparent 69%),
-    linear-gradient(90deg, #170e08ad 0%, #170e0840 45%, transparent 78%);
+    linear-gradient(7deg, #000000ea 0%, #00000078 28%, transparent 69%),
+    linear-gradient(90deg, #000000ad 0%, #00000040 45%, transparent 78%);
 }
 
 .home-burn-poster::after {
   inset: var(--poster-frame);
-  border: 1px solid #d5ac7275;
-  box-shadow: 0 0 0 1px #1c140eb0, inset 0 0 0 2px #1c140e76;
+  border: 1px solid #ffce0075;
+  box-shadow: 0 0 0 1px #000000b0, inset 0 0 0 2px #00000076;
 }
 
 .home-burn-poster figcaption {
@@ -74,19 +74,19 @@
   display: grid;
   justify-items: start;
   gap: .3rem;
-  color: #edc88c;
+  color: #ffd300;
   word-break: keep-all;
-  text-shadow: 0 2px 5px #130d08, 0 0 18px #130d08;
+  text-shadow: 0 2px 5px #000000, 0 0 18px #000000;
 }
 
 .home-burn-poster strong {
-  color: #fff0d3;
+  color: #ffd300;
   font: 750 clamp(1.65rem, 4.35vw, 3.95rem)/1.1 var(--head-font);
   letter-spacing: -.054em;
 }
 
 .home-burn-poster small {
-  color: #f5ca8d;
+  color: #ffd300;
   font: 700 clamp(.89rem, 1.65vw, 1.18rem)/1.35 var(--head-font);
   letter-spacing: -.025em;
 }
@@ -114,7 +114,7 @@
 @media (max-width: 560px) {
   .home-burn-poster img { object-position: 62% center; }
   .home-burn-poster::before {
-    background: linear-gradient(5deg, #100c09f0 0%, #100c0998 33%, transparent 74%);
+    background: linear-gradient(5deg, #000000f0 0%, #00000098 33%, transparent 74%);
   }
 }
 

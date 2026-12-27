@@ -38,8 +38,8 @@
   z-index: -1;
   content: "";
   background:
-    linear-gradient(90deg, #0c1118f5 0%, #0c1118d9 28%, #0c111878 60%, #0c111821 100%),
-    linear-gradient(0deg, #0c1118 0%, transparent 70%);
+    linear-gradient(90deg, #000000f5 0%, #000000d9 28%, #00000078 60%, #00000021 100%),
+    linear-gradient(0deg, #000000 0%, transparent 70%);
 }
 
 .jr-intro-inner {
@@ -88,7 +88,7 @@
 }
 
 .jr-intro p {
-  color: #e4dfd4;
+  color: #ffffff;
   font-size: clamp(1rem, 1.6vw, 1.15rem);
   max-width: 43ch;
   word-break: keep-all;
@@ -195,7 +195,7 @@
 
 .jr-controls select {
   appearance: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='7'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23d9af6b' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='7'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23ffd400' stroke-width='1.5'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 12px center;
   padding-inline-end: 33px;
@@ -388,8 +388,8 @@
 
 @media (max-width: 650px) {
   .jr-intro::after {
-    background: linear-gradient(0deg, #0c1118 0%, #0c1118d9 25%, #0c111850 100%),
-                linear-gradient(90deg, #0c111888 0%, transparent 80%);
+    background: linear-gradient(0deg, #000000 0%, #000000d9 25%, #00000050 100%),
+                linear-gradient(90deg, #00000088 0%, transparent 80%);
   }
 
   .jr-art { object-position: 62% center; }

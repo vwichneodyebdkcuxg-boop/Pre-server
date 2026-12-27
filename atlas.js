@@ -114,6 +114,14 @@
     box.replaceChildren();
     if(!row) {box.hidden=true;return;}
     box.hidden=false;
+    const art = {'ember-grove':'cinders','dusk-shelf':'tide','echo-cairn':'crypt','north-well':'aurora'};
+    const region = [row.id,...row.links].find(id=>Object.hasOwn(art,id));
+    if (region) {
+      const landscape = node('img','','atlas-land');
+      landscape.alt = '';
+      landscape.src = 'realm-'+art[region]+'-small.webp';
+      box.append(landscape);
+    }
     const tab=tabs[row.tab],icon=node('span',tab.glyph,'atlas-detail-icon'),name=node('h3',row.name);
     icon.setAttribute('aria-hidden','true');name.tabIndex=-1;name.id='atlas-current-detail';
     const stats=node('dl');

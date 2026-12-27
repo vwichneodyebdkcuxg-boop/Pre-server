@@ -27,9 +27,9 @@
   gap: 4px;
   max-width: 100%;
   padding: 4px;
-  border: 1px solid #9d8156;
-  background: #0c131be8;
-  box-shadow: 0 8px 28px #060a11a6, inset 0 0 0 1px #e8c58724;
+  border: 1px solid #ffce00;
+  background: #000000e8;
+  box-shadow: 0 8px 28px #000000a6, inset 0 0 0 1px #ffd30024;
 }
 
 .home-banner-controls button {
@@ -40,10 +40,10 @@
   align-items: center;
   min-height: 44px;
   padding: 4px 12px;
-  border: 1px solid #d2ab6b36;
+  border: 1px solid #ffce0036;
   border-radius: 2px;
-  background: #22272d;
-  color: #f8edda;
+  background: #000000;
+  color: #ffffff;
   font-size: .875rem;
   font-weight: 700;
   line-height: 1.3;
@@ -52,7 +52,7 @@
 
 .home-banner-controls button:hover {
   border-color: var(--gold);
-  background: #3c3123;
+  background: #000000;
   color: var(--gold-hover);
 }
 
@@ -61,10 +61,10 @@
 }
 
 .home-banner-controls button[aria-pressed="true"] {
-  border-color: #f1d4a0;
-  background: linear-gradient(170deg, #f1d6a2, #b98f55);
-  box-shadow: inset 0 1px #fff0c6, inset 0 -2px #765433;
-  color: #21170c;
+  border-color: #ffce00;
+  background: linear-gradient(170deg, #ffd300, #ffd300);
+  box-shadow: inset 0 1px #ffd300, inset 0 -2px #ffd300;
+  color: #000000;
 }
 
 .home-banner-controls button:disabled {

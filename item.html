@@ -3,16 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0c1118">
+<meta name="theme-color" content="#000000">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <title>아이템 정보 | 2.0 덕배서버</title>
 <meta name="description" content="2.0 덕배서버 아이템 정보. 무기, 방어구, 악세서리, 인형, 룬, 레어템 고인챈트 및 마안 정보를 확인하세요.">
-<link rel="stylesheet" href="site.css">
-<link rel="stylesheet" href="motion.css">
-<link rel="stylesheet" href="records.css">
-<script defer src="site-shell.js"></script>
-<script defer src="motion.js"></script>
-<script defer src="records.js"></script>
+<link rel="stylesheet" href="site.css?v=9">
+<link rel="stylesheet" href="motion.css?v=9">
+<link rel="stylesheet" href="records.css?v=9">
+<script defer src="site-shell.js?v=9"></script>
+<script defer src="motion.js?v=9"></script>
+<script defer src="records.js?v=9"></script>
+<link rel="stylesheet" href="regalia.css?v=9">
+<link rel="icon" href="crest.svg" type="image/svg+xml">
 </head>
 <body class="records item-page">
 <header id="site-header"></header>
@@ -28,6 +30,7 @@
   </header>
   <nav class="records-switch" aria-label="게임 정보"><div class="site-wrap"><a href="item.html" aria-current="page">아이템 정보</a><a href="schedule.html">보스 정보</a><a href="enchant.html">인챈트 정보</a></div></nav>
   <div class="site-wrap records-body">
+    <p class="renew-reminder"><strong>리뉴얼 공사 중</strong> 아이템, 인챈트, 합성 정보는 실제 게임과 무관합니다.</p>
     <div id="lookup" hidden>
       <div class="group-picks" role="group" aria-label="아이템 분류"><button type="button" data-scope="all" aria-pressed="true">전체</button><button type="button" data-scope="weapon" aria-pressed="false">무기</button><button type="button" data-scope="armor" aria-pressed="false">방어구</button><button type="button" data-scope="accessory" aria-pressed="false">악세서리</button><button type="button" data-scope="doll" aria-pressed="false">인형</button><button type="button" data-scope="rune" aria-pressed="false">룬</button><button type="button" data-scope="rare" aria-pressed="false">레어템 고인챈트</button><button type="button" data-scope="eye" aria-pressed="false">마안</button></div>
       <form class="lookup-form" role="search">

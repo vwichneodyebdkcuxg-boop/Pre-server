@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0c1118">
+<meta name="theme-color" content="#000000">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <title>2.0 덕배서버</title>
 <meta name="description" content="2.0 덕배서버의 운영 방향을 소개합니다. 아이템 옵션과 보스 출현 장소, 강화 및 합성 확률을 확인하세요.">
@@ -24,26 +24,28 @@
   } catch {}
 })();
 </script>
-<link rel="stylesheet" href="site.css">
-<link rel="stylesheet" href="home.css">
-<link rel="stylesheet" href="motion.css">
-<link rel="stylesheet" href="banner.css">
-<link rel="stylesheet" href="fire-scenes.css">
-<link rel="stylesheet" href="gate-intro.css">
-<script defer src="site-shell.js"></script>
-<script defer src="motion.js"></script>
-<script defer src="home.js"></script>
-<script defer src="gate-intro.js"></script>
-<script defer src="fire-effect.js"></script>
-<script defer src="banner.js"></script>
+<link rel="stylesheet" href="site.css?v=9">
+<link rel="stylesheet" href="home.css?v=9">
+<link rel="stylesheet" href="motion.css?v=9">
+<link rel="stylesheet" href="banner.css?v=9">
+<link rel="stylesheet" href="fire-scenes.css?v=9">
+<link rel="stylesheet" href="gate-intro.css?v=9">
+<script defer src="site-shell.js?v=9"></script>
+<script defer src="motion.js?v=9"></script>
+<script defer src="gate-intro.js?v=9"></script>
+<script defer src="home.js?v=9"></script>
+<script defer src="fire-effect.js?v=9"></script>
+<script defer src="banner.js?v=9"></script>
+<link rel="stylesheet" href="regalia.css?v=9">
+<link rel="icon" href="crest.svg" type="image/svg+xml">
 </head>
 <body>
 <header id="site-header"></header>
 <main id="main-content" tabindex="-1">
   <section class="home-hero" aria-labelledby="home-title">
     <picture class="home-hero-art is-current" data-banner-slide="0" aria-hidden="true">
-      <source media="(max-width: 690px)" srcset="home-small.webp">
-      <img src="home.webp" alt="" fetchpriority="high" decoding="async" width="1536" height="1024">
+      <source media="(max-width: 690px)" srcset="realm-oath-small.webp">
+      <img src="realm-oath.webp" alt="" fetchpriority="high" decoding="async" width="1920" height="768">
     </picture>
     <picture class="home-hero-art" data-banner-slide="1" aria-hidden="true">
       <source media="(max-width: 690px)" srcset="grove-banner-small.webp">
@@ -53,12 +55,10 @@
       <div class="home-hero-copy">
         <div class="home-burn-stage" data-mode="title">
           <div class="home-burn-title">
+            <div class="blade" aria-hidden="true"><img src="crest.svg" width="70" height="70" alt=""></div>
             <h1 id="home-title"><span>2.0</span> 덕배서버</h1>
             <p class="home-lead">오리지날 그때의 낭만</p>
-            <ul class="home-server-rules" aria-label="서버 운영 방향">
-              <li>모든 게임 속 재화는 유저 간 거래가 가능합니다.</li>
-              <li>운영자는 서버 유지보수에만 최소한으로 관여합니다.</li>
-            </ul>
+
           </div>
           <figure class="home-burn-poster" aria-hidden="true">
             <picture>
@@ -68,17 +68,21 @@
             <figcaption><small>2.0 덕배서버</small><strong>타오르는 관문</strong></figcaption>
           </figure>
         </div>
+        <ul class="home-server-rules" aria-label="서버 운영 방향">
+          <li>모든 게임 속 재화 <strong>유저 간 현금거래 가능</strong></li>
+          <li>운영자는 서버 유지보수에만 최소한으로 관여합니다.</li>
+        </ul>
         <div class="home-actions">
           <a class="btn btn-primary home-download" href="resources.html">
             <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg>
-            <span><strong>클라이언트 다운로드</strong><small>파일 제공 준비 중 · 안내 보기</small></span>
+            <span><strong>클라이언트 다운로드</strong><small>파일 준비 중</small></span>
           </a>
-          <a class="btn btn-ghost" href="#routes">사냥터 찾아보기</a>
-          <a class="home-text-link" href="guide.html">시작 가이드</a>
+          <a class="btn btn-ghost" href="#routes">사냥터 탐색</a>
+          <a class="home-text-link" href="guide.html">시작 가이드 <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <div class="home-banner-controls" role="group" aria-label="배경 장면" hidden>
-        <button type="button" data-banner-index="0" aria-pressed="true">산성 전경</button>
+        <button type="button" data-banner-index="0" aria-pressed="true">성채의 기사</button>
         <button type="button" data-banner-index="1" aria-pressed="false">잿바람 수풀</button>
       </div>
       <p id="home-banner-status" role="status"></p>
@@ -107,6 +111,7 @@
           <a class="home-text-link" href="archive.html">공지·패치 전체</a>
         </div>
         <ul class="home-log">
+          <li><button class="renew-open" type="button" aria-haspopup="dialog" aria-controls="renew"><span>공지</span><strong>홈페이지 리뉴얼 및 게임 정보 안내</strong></button></li>
           <li><a href="archive.html#notice-record"><span>공지</span><strong>2.0 덕배서버 이용 안내</strong></a></li>
           <li><a href="archive.html#patch-014"><span>패치 0.1.4</span><strong>잿바람 수풀 탐사 기록 추가</strong></a></li>
         </ul>
@@ -117,41 +122,66 @@
           <a class="home-text-link" href="schedule.html">전체 보스 보기</a>
         </div>
         <a class="home-boss-feature" href="schedule.html">
-          <span class="boss-number"><b>24</b><span>종</span></span>
+          <svg width="55" height="55" aria-hidden="true" class="boss-mask" viewBox="0 0 60 60" stroke="currentColor" stroke-width="2" fill="none"><path d="M30 4 20 17 5 7l4 20 8 9 1 8 12 12 12-12 1-8 8-9 4-20-15 10L30 4ZM13 27l12 4-3 5-9-9m34 0-12 4 3 5 9-9M25 42l5-7 5 7M30 14v14M11 15l6 9 6-4 7 8 7-8 6 4 6-9"/></svg>
           <div><strong>모든 보스 무작위 출현</strong><small>일반 9종 · 오만의 탑 11종 · 최상급 4종</small></div>
         </a>
       </section>
     </div>
-
-    <section class="home-routes" id="routes" tabindex="-1" aria-labelledby="home-routes-title" data-reveal>
-      <div class="home-heading">
-        <h2 id="home-routes-title">다음 목적지를 고르세요.</h2>
-        <a class="home-text-link" href="atlas.html#zones">사냥터 전체 보기</a>
-      </div>
-      <div class="home-route-layout">
-        <figure class="home-map">
-          <img src="expedition-hero.svg" alt="능선 위 산성과 탐사 경로를 표시한 원정대의 창작 지도" width="1280" height="800" loading="lazy" decoding="async">
-          <figcaption>산성 정찰 지도</figcaption>
-        </figure>
-        <div class="home-route-docket">
-          <div class="home-route-options" aria-label="사냥터 선택">
-            <a id="route-grove" href="atlas.html?entry=ember-grove#zones" data-route="잿바람 수풀" data-kind="삼림" data-level="6" data-note="낡은 야영지에서 갈라지는 저지대. 첫 정찰에 적합한 구역입니다."><span>잿바람 수풀</span><small>Lv. 6</small></a>
-            <a id="route-shelf" href="atlas.html?entry=dusk-shelf#zones" data-route="긴노을 절벽길" data-kind="해안" data-level="14" data-note="물때에 따라 길이 열립니다. 조수가 바뀌기 전에 돌아오는 편이 좋습니다."><span>긴노을 절벽길</span><small>Lv. 14</small></a>
-            <a id="route-cairn" href="atlas.html?entry=echo-cairn#zones" data-route="반향 돌무덤" data-kind="동굴" data-level="23" data-note="돌먼지가 겹친 동굴. 발소리가 가장 먼저 위험을 알립니다."><span>반향 돌무덤</span><small>Lv. 23</small></a>
-            <a id="route-well" href="atlas.html?entry=north-well#zones" data-route="북극성 우물" data-kind="설원" data-level="33" data-note="한낮에도 얼음이 남는 설원. 쉼터 표시를 확인하고 이동하세요."><span>북극성 우물</span><small>Lv. 33</small></a>
-          </div>
-          <div id="home-route-detail" class="home-route-detail" hidden>
-            <p id="home-route-meta"></p>
-            <h3 id="home-route-name"></h3>
-            <p id="home-route-note"></p>
-            <a id="home-route-link" class="btn btn-ghost" href="atlas.html#zones">이 사냥터의 도감 보기</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
   </div>
+  <section class="wilds" id="routes" aria-label="사냥터" tabindex="-1" data-land="cinders">
+    <div class="wilds-art" aria-hidden="true">
+      <picture class="lit"><source media="(max-width: 700px)" srcset="realm-cinders-small.webp"><img src="realm-cinders.webp" alt="" loading="lazy" decoding="async"></picture>
+      <picture><source media="(max-width: 700px)" srcset="realm-tide-small.webp"><img src="realm-tide.webp" alt="" loading="lazy" decoding="async"></picture>
+      <picture><source media="(max-width: 700px)" srcset="realm-crypt-small.webp"><img src="realm-crypt.webp" alt="" loading="lazy" decoding="async"></picture>
+      <picture><source media="(max-width: 700px)" srcset="realm-aurora-small.webp"><img src="realm-aurora.webp" alt="" loading="lazy" decoding="async"></picture>
+    </div>
+    <div class="wilds-haze" aria-hidden="true"></div>
+    <div class="site-wrap wilds-inner">
+      <div class="wilds-toolbar">
+        <h2><svg viewBox="0 0 80 45" width="60" height="38" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 34 22 14l7 6L40 3l12 18 7-7 19 20M10 35l12-13 4 5M17 39 40 5v9l-9 15 11-8 15 16M52 23l13 12M12 40h56"/></svg>사냥터</h2>
+        <a href="atlas.html#zones">전체 사냥터 <span aria-hidden="true">⟶</span></a>
+      </div>
+      <div class="wilds-copy" id="field-description" aria-live="polite" aria-atomic="true">
+        <div class="field-rank"><span data-geo>삼림</span><i></i>권장 레벨 <b data-lv>6</b></div>
+        <h3>잿바람 수풀</h3>
+        <p>숯빛 숲길 끝에서 불씨가 흩날린다.<br>숯귀 산토의 발자국을 따라 옛 야영지로 향하자.</p>
+        <a class="field-more" href="atlas.html?entry=ember-grove#zones">사냥터 상세 보기 <svg viewBox="0 0 46 16" width="40" height="16" stroke="currentColor" fill="none" aria-hidden="true"><path d="M0 8h44L32 2m12 6-12 6M8 5l4 3-4 3"/></svg></a>
+      </div>
+      <div class="field-trail">
+        <button aria-label="이전 사냥터" type="button" data-step="-1" hidden><svg viewBox="0 0 44 44" stroke="currentColor" fill="none" aria-hidden="true"><path d="M31 3 10 22l21 19M30 10 17 22l13 12"/></svg></button>
+        <div class="field-options" aria-label="사냥터 선택">
+          <a href="atlas.html?entry=ember-grove#zones" id="to-grove" data-key="cinders" data-geo="삼림" data-level="6" data-note="숯빛 숲길 끝에서 불씨가 흩날린다.|숯귀 산토의 발자국을 따라 옛 야영지로 향하자.">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3v41M24 16l-9 6m9-12L12 25l4-1-9 11 17-4 17 4-9-11 4 1L24 10m0 12 8 5m-8-1-7 3M4 31l6-12 3 3m31 9-6-12-3 3M15 41l9-4 9 4"/></svg>
+            <span>잿바람 수풀</span>
+          </a>
+          <a href="atlas.html?entry=dusk-shelf#zones" id="to-shelf" data-key="tide" data-geo="해안" data-level="14" data-note="해가 지면 바닷길이 잠시 모습을 드러낸다.|밀물이 절벽을 삼키기 전에 등대에 닿아야 한다.">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 29q12 0 15-8C25 6 43 14 42 25c-2-6-12-7-13 0-1 5 3 9 13 9M3 35q11 0 18-9m-14 15 17-6 16 6M7 21a12 12 0 0 1 19-11M4 15l6 1m2-13 3 6"/></svg>
+            <span>긴노을 절벽길</span>
+          </a>
+          <a href="atlas.html?entry=echo-cairn#zones" id="to-cairn" data-key="crypt" data-geo="동굴" data-level="23" data-note="한 걸음 내디딜 때마다 두 번의 발소리가 울린다.|무너진 석문 너머로 횃불을 낮춰 들자.">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="m4 40 7-22 4-1 2 23M44 40 37 18l-4-1-2 23M11 14l7-8h12l7 8zM5 41h38M20 36l4-15 4 15zm4-32v9M10 36l4-4m24 4-4-4"/></svg>
+            <span>반향 돌무덤</span>
+          </a>
+          <a href="atlas.html?entry=north-well#zones" id="to-well" data-key="aurora" data-geo="설원" data-level="33" data-note="한낮에도 녹지 않는 얼음 아래 별빛이 고인다.|눈보라가 잦아들면 푸른 빛을 따라 북쪽으로.">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2v44M4 13l40 22M4 35l40-22M17 6l7 7 7-7m0 36-7-7-7 7M4 21l10-2-2-10m32 18-10 2 2 10M4 27l10 2-2 10m32-18-10-2 2-10M24 16l7 4v8l-7 4-7-4v-8z"/></svg>
+            <span>북극성 우물</span>
+          </a>
+        </div>
+        <button aria-label="다음 사냥터" type="button" data-step="1" hidden><svg viewBox="0 0 44 44" stroke="currentColor" fill="none" aria-hidden="true"><path d="M13 3 34 22 13 41M14 10l13 12-13 12"/></svg></button>
+      </div>
+    </div>
+  </section>
 </main>
+<dialog id="renew" aria-labelledby="renew-title" aria-describedby="renew-desc">
+  <form method="dialog">
+    <button class="renew-x" type="submit" aria-label="공지 닫기"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path d="m4 4 16 16M20 4 4 20"/></svg></button>
+    <div class="blade" aria-hidden="true"><img src="crest.svg" width="66" height="66" alt=""></div>
+    <p class="renew-label">2.0 덕배서버 공지</p>
+    <h2 id="renew-title">홈페이지 리뉴얼 공사 중입니다.</h2>
+    <p id="renew-desc"><strong>아이템 정보와 인챈트, 합성 정보</strong>는<br> 실제 게임과 무관합니다.</p>
+    <button type="submit" class="btn btn-primary" autofocus>확인</button>
+  </form>
+</dialog>
 <footer id="site-footer"></footer>
 </body>
 </html>

@@ -27,7 +27,7 @@
         const skip=document.createElement('a');skip.className='site-skip';skip.textContent='본문으로 건너뛰기';
         const main=document.querySelector('main'); if(main&&!main.id)main.id='main-content';skip.href='#'+(main?.id||'main-content');document.body.prepend(skip);
       }
-      h.innerHTML='<div class="site-wrap site-header-inner"><a class="site-brand" href="index.html" aria-label="2.0 덕배서버 홈"><span class="site-brand-mark">'+icon('compass')+'</span><span><strong>2.0 덕배서버</strong></span></a><nav class="site-nav" id="site-navigation" aria-label="주 메뉴"><ul>'+nav.map(([path,name])=>'<li><a href="'+path+'"'+(path===active?' aria-current="page"':'')+'>'+name+'</a></li>').join('')+'</ul></nav><div class="site-top-actions"><a class="top-download" href="resources.html"><svg class="site-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>다운로드</a><button type="button" class="site-menu-toggle" aria-expanded="false" aria-controls="site-navigation" aria-label="주 메뉴 열기">'+icon('menu')+'</button></div></div>';
+      h.innerHTML='<div class="site-wrap site-header-inner"><a class="site-brand" href="index.html" aria-label="2.0 덕배서버 홈"><img class="crest" width="48" height="52" src="crest.svg" alt=""><span><strong>2.0 덕배서버</strong></span></a><nav class="site-nav" id="site-navigation" aria-label="주 메뉴"><ul>'+nav.map(([path,name])=>'<li><a href="'+path+'"'+(path===active?' aria-current="page"':'')+'>'+name+'</a></li>').join('')+'</ul></nav><div class="site-top-actions"><a class="top-download" href="resources.html"><svg class="site-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>다운로드</a><button type="button" class="site-menu-toggle" aria-expanded="false" aria-controls="site-navigation" aria-label="주 메뉴 열기">'+icon('menu')+'</button></div></div>';
       const button=h.querySelector('.site-menu-toggle'), n=h.querySelector('.site-nav');
       const set=(open,focus=false)=>{
         h.dataset.open=String(open);button.setAttribute('aria-expanded',String(open));button.setAttribute('aria-label',open?'주 메뉴 닫기':'주 메뉴 열기');button.innerHTML=icon(open?'close':'menu');
@@ -44,9 +44,15 @@
     }
     if(f){
       f.classList.add('site-footer');
-      f.innerHTML='<div class="site-wrap site-footer-inner"><div><a class="site-brand" href="index.html"><span class="site-brand-mark">'+icon('compass')+'</span><span><strong>2.0 덕배서버</strong></span></a><p>세계 도감은 예시 자료입니다. 이 홈페이지는 게임 서버와 실시간으로 연결되지 않습니다.</p></div><nav aria-label="하단 메뉴"><a href="item.html">아이템 정보</a><a href="schedule.html">보스 정보</a><a href="enchant.html">인챈트 정보</a></nav><span class="site-badge"><i></i>사이트 시안</span></div>';
+      f.innerHTML='<div class="site-wrap site-footer-inner"><div><a class="site-brand" href="index.html"><img class="crest" width="48" height="52" src="crest.svg" alt=""><span><strong>2.0 덕배서버</strong></span></a><p>세계 도감은 예시 자료입니다. 이 홈페이지는 게임 서버와 실시간으로 연결되지 않습니다.</p></div><nav aria-label="하단 메뉴"><a href="item.html">아이템 정보</a><a href="schedule.html">보스 정보</a><a href="enchant.html">인챈트 정보</a></nav><a class="up-link" href="#site-header" aria-label="맨 위로">↑</a></div>';
     }
   }
+  document.addEventListener('click', e=>{
+    if(!e.target.closest('.up-link')) return;
+    e.preventDefault();
+    window.scrollTo({top:0, behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+    document.querySelector('.site-header .site-brand')?.focus({preventScroll:true});
+  });
   window.ExpeditionSite=Object.freeze({icon,mount});
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount,{once:true});
   else mount();
