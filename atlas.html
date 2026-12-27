@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="2.0 덕배서버 사이트의 예시 아이템, 마법, 사냥터 및 몬스터 도감">
+  <title>세계 도감 | 2.0 덕배서버</title>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="atlas.css">
+  <link rel="stylesheet" href="motion.css">
+  <script src="site-shell.js" defer></script>
+  <script src="motion.js" defer></script>
+  <script src="atlas.js" defer></script>
+</head>
+<body class="atlas-page">
+  <header id="site-header"></header>
+  <main id="main" class="atlas-wrap site-wrap" tabindex="-1">
+    <section class="atlas-hero" aria-labelledby="atlas-title">
+      <picture aria-hidden="true"><source media="(max-width: 690px)" srcset="codex-small.webp"><img class="atlas-hero-art" src="codex.webp" alt="" fetchpriority="high" decoding="async"></picture>
+      <div class="atlas-hero-copy">
+        <h1 id="atlas-title">세계 도감</h1>
+        <p>사냥터와 몬스터, 마법을 둘러보세요.<br><a class="atlas-real" href="item.html">덕배서버 아이템 정보 보기 →</a></p>
+        <span class="site-badge">가상 세계관 예시</span>
+      </div>
+    </section>
+
+    <div class="atlas-browser">
+      <div class="atlas-tabs" role="tablist" aria-label="도감 분류">
+        <a href="#samples" id="atlas-tab-items" role="tab" aria-controls="atlas-panel" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 19 5-5m-6-2 8 8M7 13l9-9 4-1-1 4-9 9"/></svg><span>예시 장비</span></a>
+        <a href="#magic" id="atlas-tab-magic" role="tab" aria-controls="atlas-panel" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c0 5.5 3.5 9 9 10-5.5 0-9 3.5-9 10 0-6.5-3.5-10-10-10 6.5-1 10-4.5 10-10Z"/><path d="M18 3v5m-2.5-2.5h5"/></svg><span>마법</span></a>
+        <a href="#zones" id="atlas-tab-zones" role="tab" aria-controls="atlas-panel" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7 6-4 6 3 6-3v14l-6 4-6-3-6 3V7Zm6-4v15m6-12v15"/><circle cx="15" cy="11" r="1.5"/></svg><span>사냥터</span></a>
+        <a href="#bestiary" id="atlas-tab-bestiary" role="tab" aria-controls="atlas-panel" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17c0-3 3-4 4-6 1-2 3-3 4-3s3 1 4 3c1 2 4 3 4 6 0 2-2 3-4 2-2-1-2-1-4-1s-2 0-4 1c-2 1-4 0-4-2Z"/><path d="M5 11 3.5 7m5.5 0L8 3m7 4 1-4m3 8 1.5-4"/></svg><span>몬스터</span></a>
+      </div>
+      <section id="atlas-panel" class="atlas-panel" role="tabpanel" aria-labelledby="atlas-tab-items">
+        <div class="atlas-panel-heading">
+          <h2 id="atlas-section-title">아이템 도감</h2>
+          <button id="atlas-share" type="button" class="atlas-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 13 4-4m-6 6-1 1a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0m2 2 1-1a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0" transform="translate(1 1)"/></svg>
+            현재 보기 링크
+          </button>
+        </div>
+        <div id="atlas-link-box" class="atlas-linkbox" hidden>
+          <label for="atlas-link">공유 주소</label>
+          <input id="atlas-link" readonly type="url">
+          <button id="atlas-copy" class="atlas-btn" type="button">복사</button>
+          <p id="atlas-copy-state" role="status"></p>
+        </div>
+        <form id="atlas-controls" role="search" aria-label="도감 검색 및 필터">
+          <label class="atlas-search-label" for="atlas-search">
+            검색어
+            <span class="atlas-search-field">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.75"/><path d="m15 15 5 5"/></svg>
+              <input id="atlas-search" type="search" maxlength="100" placeholder="이름이나 단서를 입력">
+            </span>
+          </label>
+          <label for="atlas-category">분류<select id="atlas-category"></select></label>
+          <label for="atlas-level">권장 레벨
+            <select id="atlas-level">
+              <option value="">전체 레벨</option>
+              <option value="1-10">1–10</option>
+              <option value="11-20">11–20</option>
+              <option value="21-30">21–30</option>
+              <option value="31+">31 이상</option>
+            </select>
+          </label>
+          <button id="atlas-clear" class="atlas-btn" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m7 7 10 10M7 17 17 7"/></svg>
+            초기화
+          </button>
+        </form>
+
+        <div class="atlas-result-toolbar">
+          <p id="atlas-count" class="atlas-count" role="status"></p>
+          <ul id="atlas-active-filters" class="atlas-active-filters" aria-label="적용한 검색 조건" hidden></ul>
+        </div>
+        <div class="atlas-content">
+          <ul id="atlas-results" class="atlas-results" aria-label="도감 결과"></ul>
+          <aside id="atlas-detail" class="atlas-detail" aria-label="선택한 항목 상세" hidden></aside>
+        </div>
+        <div id="atlas-empty" class="atlas-empty" hidden>
+          <strong>조건에 맞는 기록이 없습니다.</strong>
+          <p>검색어를 바꾸거나 적용한 조건을 지워 보세요.</p>
+          <button id="atlas-empty-reset" class="atlas-btn" type="button">조건 초기화</button>
+        </div>
+        <noscript><p>도감에서 검색하거나 상세 기록을 보려면 JavaScript를 켜 주세요.</p></noscript>
+      </section>
+    </div>
+    <nav class="atlas-related" aria-label="원정 관련 페이지">
+      <a href="guide.html">시작 가이드</a>
+      <a href="archive.html">공지·패치</a>
+      <a href="schedule.html">보스 정보</a>
+    </nav>
+  </main>
+  <footer id="site-footer"></footer>
+</body>
+</html>

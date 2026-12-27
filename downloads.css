@@ -1,0 +1,104 @@
+.download-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(10px, 1.6vw, 18px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.download-card {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 9px;
+  min-width: 0;
+  padding: clamp(13px, 2.2vw, 23px);
+  border: 1px solid var(--line);
+  border-block-start-color: var(--jr-rule);
+  background: var(--panel);
+}
+
+.download-card-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 4px 12px;
+}
+
+.download-card h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 750;
+}
+
+.download-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: .875rem;
+}
+
+.download-status {
+  flex: none;
+  color: var(--gold-hover);
+  font-size: .815rem;
+  font-weight: 650;
+}
+
+.download-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: .55rem;
+  justify-self: start;
+  min-height: 44px;
+  margin-top: .2rem;
+  padding: 7px 15px;
+  border: 1px solid var(--jr-rule);
+  border-radius: 4px;
+  background: var(--bg);
+  color: var(--gold);
+  font: 700 .875rem/1.35 var(--body-font);
+}
+
+.download-button:disabled {
+  border-color: var(--line);
+  background: var(--panel-deep);
+  color: var(--muted);
+  cursor: not-allowed;
+}
+
+.download-icon {
+  position: relative;
+  flex: 0 0 12px;
+  height: 14px;
+  border-block-end: 1px solid currentColor;
+}
+
+.download-icon::before,
+.download-icon::after {
+  position: absolute;
+  content: "";
+}
+
+.download-icon::before {
+  inset: 0 auto auto 50%;
+  height: 8px;
+  border-inline-start: 1px solid currentColor;
+  transform: translateX(-.5px);
+}
+
+.download-icon::after {
+  inset: 3px auto auto 3px;
+  width: 6px;
+  height: 6px;
+  border: solid currentColor;
+  border-width: 0 1px 1px 0;
+  transform: rotate(45deg);
+}
+
+@media (max-width: 590px) {
+  .download-grid { grid-template-columns: minmax(0, 1fr); }
+  .download-button { width: 100%; }
+}

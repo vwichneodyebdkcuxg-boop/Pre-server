@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0c1118">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>아이템 정보 | 2.0 덕배서버</title>
+<meta name="description" content="2.0 덕배서버 아이템 정보. 무기, 방어구, 악세서리, 인형, 룬, 레어템 고인챈트 및 마안 정보를 확인하세요.">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="motion.css">
+<link rel="stylesheet" href="records.css">
+<script defer src="site-shell.js"></script>
+<script defer src="motion.js"></script>
+<script defer src="records.js"></script>
+</head>
+<body class="records item-page">
+<header id="site-header"></header>
+<main id="main" tabindex="-1">
+  <header class="records-hero">
+    <picture><source media="(max-width: 690px)" srcset="armory-small.webp"><img alt="" fetchpriority="high" src="armory.webp"></picture>
+    <div class="site-wrap records-heading">
+      <a class="back-home" href="index.html">홈으로</a>
+      <h1>아이템 정보</h1>
+      <p>무기, 방어구, 악세서리, 인형, 룬, 레어템 고인챈트 및 마안 정보를 확인하세요.</p>
+      <div class="rules-note">7개 분류 <b>212</b>개 항목</div>
+    </div>
+  </header>
+  <nav class="records-switch" aria-label="게임 정보"><div class="site-wrap"><a href="item.html" aria-current="page">아이템 정보</a><a href="schedule.html">보스 정보</a><a href="enchant.html">인챈트 정보</a></div></nav>
+  <div class="site-wrap records-body">
+    <div id="lookup" hidden>
+      <div class="group-picks" role="group" aria-label="아이템 분류"><button type="button" data-scope="all" aria-pressed="true">전체</button><button type="button" data-scope="weapon" aria-pressed="false">무기</button><button type="button" data-scope="armor" aria-pressed="false">방어구</button><button type="button" data-scope="accessory" aria-pressed="false">악세서리</button><button type="button" data-scope="doll" aria-pressed="false">인형</button><button type="button" data-scope="rune" aria-pressed="false">룬</button><button type="button" data-scope="rare" aria-pressed="false">레어템 고인챈트</button><button type="button" data-scope="eye" aria-pressed="false">마안</button></div>
+      <form class="lookup-form" role="search">
+        <label class="find-field"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.6" fill="none"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" id="query" aria-label="아이템명, 옵션, 드랍몬스터 검색" placeholder="아이템명, 옵션, 드랍몬스터 검색" maxlength="80" autocomplete="off"></label>
+        <select id="class-filter" aria-label="착용 클래스"><option value="">전체 클래스</option><option value="군">군주</option><option value="기">기사</option><option value="요">요정</option><option value="마">마법사</option></select>
+        <button type="reset" class="reset"><svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7"><path d="M4 4v6h6M4 10a8 8 0 1 1 1 7"/></svg>초기화</button>
+        <p class="match-count" role="status"></p>
+      </form>
+    </div>
+    <div class="sheets">
+      <section data-group="weapon" data-label="무기">
+<article class="sheet"><h2 id="group-1-0">무기 정보</h2>
+<table aria-labelledby="group-1-0"><thead><tr><th scope="col">아이템명</th><th scope="col">작은몹</th><th scope="col">큰몹</th><th scope="col">옵션</th><th scope="col">안전인첸</th><th scope="col">클래스</th><th scope="col">종류</th><th scope="col">이팩트</th><th scope="col">비고</th><th scope="col">드랍몬스터</th></tr></thead>
+<tbody>
+<tr><td data-label="아이템명">대검</td><td data-label="작은몹">20</td><td data-label="큰몹">17</td><td data-label="옵션">추타+3</td><td data-label="안전인첸">6</td><td data-label="클래스">기</td><td data-label="종류">양손검</td><td data-label="이팩트">-</td><td data-label="비고">상점 드랍</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">무관의 양손검</td><td data-label="작은몹">20</td><td data-label="큰몹">26</td><td data-label="옵션">명중+1 추타+5 PVP추타+5</td><td data-label="안전인첸">6</td><td data-label="클래스">기</td><td data-label="종류">양손검</td><td data-label="이팩트">-</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">나이트발드의 양손검</td><td data-label="작은몹">26</td><td data-label="큰몹">28</td><td data-label="옵션">명중+3 추타+8 PVP추타+5 STR+1 스턴적중+5</td><td data-label="안전인첸">6</td><td data-label="클래스">기</td><td data-label="종류">양손검</td><td data-label="이팩트">-</td><td data-label="비고">드랍, 제작</td><td data-label="드랍몬스터">나이트발드</td></tr>
+<tr><td data-label="아이템명">진명황의 집행검</td><td data-label="작은몹">30</td><td data-label="큰몹">37</td><td data-label="옵션">명중+8 추타+26 STR+2 PVP추타+10 스턴적중+10</td><td data-label="안전인첸">0</td><td data-label="클래스">기</td><td data-label="종류">양손검</td><td data-label="이팩트">-</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">황금지휘봉</td><td data-label="작은몹">14</td><td data-label="큰몹">20</td><td data-label="옵션">명중+5</td><td data-label="안전인첸">6</td><td data-label="클래스">군</td><td data-label="종류">한손검</td><td data-label="이팩트">-</td><td data-label="비고">상점 드랍</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">싸울아비장검</td><td data-label="작은몹">16</td><td data-label="큰몹">14</td><td data-label="옵션">명중+5 추타+2 PVP추타+5</td><td data-label="안전인첸">6</td><td data-label="클래스">기</td><td data-label="종류">한손검</td><td data-label="이팩트">-</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">오리하루콘단검</td><td data-label="작은몹">9</td><td data-label="큰몹">9</td><td data-label="옵션">명중+2 추타+3</td><td data-label="안전인첸">6</td><td data-label="클래스">군기요마</td><td data-label="종류">단검</td><td data-label="이팩트">-</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">드레이크 킹</td></tr>
+<tr><td data-label="아이템명">생명의단검</td><td data-label="작은몹">18</td><td data-label="큰몹">18</td><td data-label="옵션">명중+5 추타+8 HP+100</td><td data-label="안전인첸">6</td><td data-label="클래스">군기요</td><td data-label="종류">단검</td><td data-label="이팩트">-</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">바람칼날의단검</td><td data-label="작은몹">23</td><td data-label="큰몹">15</td><td data-label="옵션">명중+15 추타+16 DEX+2 HP+100</td><td data-label="안전인첸">0</td><td data-label="클래스">군기요</td><td data-label="종류">단검</td><td data-label="이팩트">-</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">데스나이트의불검</td><td data-label="작은몹">18</td><td data-label="큰몹">18</td><td data-label="옵션">명중+5 추타+3 PVP추타+5</td><td data-label="안전인첸">6</td><td data-label="클래스">군기요</td><td data-label="종류">한손검</td><td data-label="이팩트">헬파이어</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">데스나이트</td></tr>
+<tr><td data-label="아이템명">커츠의검</td><td data-label="작은몹">15</td><td data-label="큰몹">11</td><td data-label="옵션">명중+4 추타+5 PVP추타+5</td><td data-label="안전인첸">6</td><td data-label="클래스">군기요</td><td data-label="종류">한손검</td><td data-label="이팩트">라이트닝스트라이크</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">커츠</td></tr>
+<tr><td data-label="아이템명">포르세의검</td><td data-label="작은몹">25</td><td data-label="큰몹">23</td><td data-label="옵션">명중+6 추타+12 STR+2 PVP추타+10</td><td data-label="안전인첸">0</td><td data-label="클래스">군</td><td data-label="종류">한손검</td><td data-label="이팩트">-</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">크로스보우</td><td data-label="작은몹">3</td><td data-label="큰몹">2</td><td data-label="옵션">명중+3 추타+2</td><td data-label="안전인첸">6</td><td data-label="클래스">기요</td><td data-label="종류">양손활</td><td data-label="이팩트">-</td><td data-label="비고">상점 드랍</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">장궁</td><td data-label="작은몹">3</td><td data-label="큰몹">3</td><td data-label="옵션">추타+3</td><td data-label="안전인첸">6</td><td data-label="클래스">요</td><td data-label="종류">양손활</td><td data-label="이팩트">-</td><td data-label="비고">상점 드랍</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">사이하의활</td><td data-label="작은몹">4</td><td data-label="큰몹">4</td><td data-label="옵션">명중+2 추타+5 PVP추타+5</td><td data-label="안전인첸">6</td><td data-label="클래스">요</td><td data-label="종류">양손활</td><td data-label="이팩트">-</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">달의장궁</td><td data-label="작은몹">4</td><td data-label="큰몹">4</td><td data-label="옵션">명중+3 추타+6 PVP추타+5 DEX+1</td><td data-label="안전인첸">6</td><td data-label="클래스">요</td><td data-label="종류">양손활</td><td data-label="이팩트">문라이트</td><td data-label="비고">드랍, 제작</td><td data-label="드랍몬스터">아이리스</td></tr>
+<tr><td data-label="아이템명">가이아의격노</td><td data-label="작은몹">7</td><td data-label="큰몹">7</td><td data-label="옵션">명중+9 추타+15 DEX+3 PVP추타+10</td><td data-label="안전인첸">0</td><td data-label="클래스">요</td><td data-label="종류">양손활</td><td data-label="이팩트">-</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">마나의지팡이</td><td data-label="작은몹">7</td><td data-label="큰몹">7</td><td data-label="옵션">명중-3 SP+1</td><td data-label="안전인첸">6</td><td data-label="클래스">마</td><td data-label="종류">지팡이</td><td data-label="이팩트">-</td><td data-label="비고">상점 드랍</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">강철마나의지팡이</td><td data-label="작은몹">15</td><td data-label="큰몹">15</td><td data-label="옵션">명중+6 추타+3 SP+3</td><td data-label="안전인첸">6</td><td data-label="클래스">마</td><td data-label="종류">지팡이</td><td data-label="이팩트">-</td><td data-label="비고">상점 드랍</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">베레스의지팡이</td><td data-label="작은몹">2</td><td data-label="큰몹">3</td><td data-label="옵션">SP+2 엠틱+10</td><td data-label="안전인첸">0</td><td data-label="클래스">마</td><td data-label="종류">지팡이</td><td data-label="이팩트">-</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">베레스</td></tr>
+<tr><td data-label="아이템명">데몬의지팡이</td><td data-label="작은몹">1</td><td data-label="큰몹">1</td><td data-label="옵션">SP+5</td><td data-label="안전인첸">0</td><td data-label="클래스">마</td><td data-label="종류">지팡이</td><td data-label="이팩트">-</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">데몬</td></tr>
+<tr><td data-label="아이템명">바포메트의지팡이</td><td data-label="작은몹">3</td><td data-label="큰몹">3</td><td data-label="옵션">명중+7 추타+5</td><td data-label="안전인첸">0</td><td data-label="클래스">마</td><td data-label="종류">지팡이</td><td data-label="이팩트">이럽션</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">바포메트</td></tr>
+<tr><td data-label="아이템명">제로스의지팡이</td><td data-label="작은몹">4</td><td data-label="큰몹">4</td><td data-label="옵션">명중+5 추타+3 INT+1 SP+5</td><td data-label="안전인첸">6</td><td data-label="클래스">마</td><td data-label="종류">지팡이</td><td data-label="이팩트">선버스트</td><td data-label="비고">드랍, 제작</td><td data-label="드랍몬스터">리치</td></tr>
+<tr><td data-label="아이템명">수정결정체지팡이</td><td data-label="작은몹">13</td><td data-label="큰몹">15</td><td data-label="옵션">WIS+2 INT+2 SP+10 MP+50</td><td data-label="안전인첸">0</td><td data-label="클래스">마</td><td data-label="종류">지팡이</td><td data-label="이팩트">라이트닝스트라이크</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+</tbody></table>
+</article>
+</section>
+<section data-group="armor" data-label="방어구">
+<article class="sheet"><h2 id="group-2-0">방어구 정보</h2>
+<table aria-labelledby="group-2-0"><thead><tr><th scope="col">아이템명</th><th scope="col">AC</th><th scope="col">옵션</th><th scope="col">안전인첸</th><th scope="col">클래스</th><th scope="col">종류</th><th scope="col">비고</th><th scope="col">드랍몬스터</th></tr></thead>
+<tbody>
+<tr><td data-label="아이템명">메르키오르의모자</td><td data-label="AC">2</td><td data-label="옵션">INT+1</td><td data-label="안전인첸">4</td><td data-label="클래스">마</td><td data-label="종류">투구</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">메르키오르, 네크로맨서</td></tr>
+<tr><td data-label="아이템명">머미로드의왕관</td><td data-label="AC">4</td><td data-label="옵션">DEX+2 명중+1 추타+1 리덕+1</td><td data-label="안전인첸">6</td><td data-label="클래스">군요</td><td data-label="종류">투구</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">머미로드</td></tr>
+<tr><td data-label="아이템명">지휘관의 투구</td><td data-label="AC">4</td><td data-label="옵션">스턴내성+5 리덕션+2</td><td data-label="안전인첸">4</td><td data-label="클래스">군기</td><td data-label="종류">투구</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">데스나이트</td></tr>
+<tr><td data-label="아이템명">신성한 마법방어 투구</td><td data-label="AC">4</td><td data-label="옵션">MR+4 리덕+1</td><td data-label="안전인첸">4</td><td data-label="클래스">군기요마</td><td data-label="종류">투구</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">드레이크 킹</td></tr>
+<tr><td data-label="아이템명">대마법사의 모자</td><td data-label="AC">4</td><td data-label="옵션">INT+1 엠틱+5 MP+10 SP+1 리덕+1</td><td data-label="안전인첸">4</td><td data-label="클래스">마</td><td data-label="종류">투구</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">흑장로</td></tr>
+<tr><td data-label="아이템명">성장의티셔츠</td><td data-label="AC">1</td><td data-label="옵션">리덕+1</td><td data-label="안전인첸">4</td><td data-label="클래스">군기요마</td><td data-label="종류">티셔츠</td><td data-label="비고">상점, -5까지 경험치 보너스 1%, 6부터 인첸당+5%</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">완력의티셔츠</td><td data-label="AC">0</td><td data-label="옵션">STR+1 추타+1</td><td data-label="안전인첸">4</td><td data-label="클래스">군기요마</td><td data-label="종류">티셔츠</td><td data-label="비고">드랍, 상점, +7부터 추타+1</td><td data-label="드랍몬스터">오만 4층</td></tr>
+<tr><td data-label="아이템명">민첩의티셔츠</td><td data-label="AC">0</td><td data-label="옵션">DEX+1 추타+1</td><td data-label="안전인첸">4</td><td data-label="클래스">군기요마</td><td data-label="종류">티셔츠</td><td data-label="비고">드랍, 상점, +7부터 추타+1</td><td data-label="드랍몬스터">오만 3층</td></tr>
+<tr><td data-label="아이템명">지식의티셔츠</td><td data-label="AC">0</td><td data-label="옵션">INT+1 SP+1</td><td data-label="안전인첸">4</td><td data-label="클래스">군기요마</td><td data-label="종류">티셔츠</td><td data-label="비고">드랍, 상점, +7부터 SP+1</td><td data-label="드랍몬스터">오만 2층</td></tr>
+<tr><td data-label="아이템명">실프의티셔츠</td><td data-label="AC">3</td><td data-label="옵션">올스텟+1 스턴내성+5 마법방어+7 리덕+2</td><td data-label="안전인첸">4</td><td data-label="클래스">군기요마</td><td data-label="종류">티셔츠</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">우그누스</td></tr>
+<tr><td data-label="아이템명">흑장로의로브</td><td data-label="AC">7</td><td data-label="옵션">SP+1 MP+50 엠틱+12 리덕+1</td><td data-label="안전인첸">4</td><td data-label="클래스">마</td><td data-label="종류">갑옷</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">흑장로</td></tr>
+<tr><td data-label="아이템명">리치로브</td><td data-label="AC">10</td><td data-label="옵션">SP+3 MP+100 엠틱+15 리덕+1</td><td data-label="안전인첸">4</td><td data-label="클래스">마</td><td data-label="종류">갑옷</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">리치</td></tr>
+<tr><td data-label="아이템명">멸마의판금갑옷</td><td data-label="AC">15</td><td data-label="옵션">HP+20 MR+7 리덕션+2</td><td data-label="안전인첸">0</td><td data-label="클래스">기</td><td data-label="종류">갑옷</td><td data-label="비고">제작, 인첸당 PVP리덕+1 MR+1</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">멸마의가죽갑옷</td><td data-label="AC">13</td><td data-label="옵션">HP+20 MR+7 리덕션+2</td><td data-label="안전인첸">0</td><td data-label="클래스">요</td><td data-label="종류">갑옷</td><td data-label="비고">제작, 인첸당 PVP리덕+1 MR+1</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">멸마의비늘갑옷</td><td data-label="AC">14</td><td data-label="옵션">HP+20 MR+7 리덕션+2</td><td data-label="안전인첸">0</td><td data-label="클래스">군</td><td data-label="종류">갑옷</td><td data-label="비고">제작, 인첸당 PVP리덕+1 MR+1</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">멸마의로브</td><td data-label="AC">11</td><td data-label="옵션">HP+20 MR+7 엠틱+12 리덕션+2</td><td data-label="안전인첸">0</td><td data-label="클래스">군</td><td data-label="종류">갑옷</td><td data-label="비고">제작, 인첸당 PVP리덕+1 MR+1</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">발라카스의마갑주</td><td data-label="AC">15</td><td data-label="옵션">HP+50/MP+50 근/원 데미지+3 SP+2 불속성저항+30%</td><td data-label="안전인첸">4</td><td data-label="클래스">군기요마</td><td data-label="종류">갑옷</td><td data-label="비고">제작 발라카스의가호(치명타)</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">안타라스의마갑주</td><td data-label="AC">15</td><td data-label="옵션">HP+150 리덕션+5 땅속성저항+30%</td><td data-label="안전인첸">4</td><td data-label="클래스">군기요마</td><td data-label="종류">갑옷</td><td data-label="비고">제작 안타라스의가호(리덕션)</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">린드비오르의마갑주</td><td data-label="AC">15</td><td data-label="옵션">HP+50/MP+50 바람속성저항+30%</td><td data-label="안전인첸">4</td><td data-label="클래스">군기요마</td><td data-label="종류">갑옷</td><td data-label="비고">제작 린드비오르의가호(MP회복)</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">파푸리온의마갑주</td><td data-label="AC">15</td><td data-label="옵션">HP+100 물속성저항+30%</td><td data-label="안전인첸">4</td><td data-label="클래스">군기요마</td><td data-label="종류">갑옷</td><td data-label="비고">제작 파푸리온의가호(HP회복)</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">거대여왕개미의 금빛날개</td><td data-label="AC">4</td><td data-label="옵션">HP+50 리덕+1 MR+5</td><td data-label="안전인첸">4</td><td data-label="클래스">군기요마</td><td data-label="종류">망토</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">거대여왕개미</td></tr>
+<tr><td data-label="아이템명">거대여왕개미의 은빛날개</td><td data-label="AC">2</td><td data-label="옵션">MP+50 WIS+1 리덕+1 MR+5 엠틱+3</td><td data-label="안전인첸">4</td><td data-label="클래스">요마</td><td data-label="종류">망토</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">거대여왕개미</td></tr>
+<tr><td data-label="아이템명">뱀파이어의망토</td><td data-label="AC">4</td><td data-label="옵션">HP+80 MR+5 엠틱+5 리덕+1</td><td data-label="안전인첸">6</td><td data-label="클래스">마</td><td data-label="종류">망토</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">뱀파이어</td></tr>
+<tr><td data-label="아이템명">격분의장갑</td><td data-label="AC">4</td><td data-label="옵션">STR+2 명중+4 리덕+1</td><td data-label="안전인첸">6</td><td data-label="클래스">기</td><td data-label="종류">장갑</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">좀비로드</td></tr>
+<tr><td data-label="아이템명">머미로드의장갑</td><td data-label="AC">1</td><td data-label="옵션">INT+2 SP+1 리덕+1</td><td data-label="안전인첸">4</td><td data-label="클래스">마</td><td data-label="종류">장갑</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">머미로드</td></tr>
+<tr><td data-label="아이템명">반역자의방패</td><td data-label="AC">4</td><td data-label="옵션">HP+30 리덕+3 확률리덕+20</td><td data-label="안전인첸">4</td><td data-label="클래스">기</td><td data-label="종류">방패</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">커츠</td></tr>
+<tr><td data-label="아이템명">쿠거의 가더</td><td data-label="AC">3</td><td data-label="옵션">STR+2 대미지감소+1 추가명중+3 추가대미지+3</td><td data-label="안전인첸">0</td><td data-label="클래스">기</td><td data-label="종류">가더</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">커츠</td></tr>
+<tr><td data-label="아이템명">우그누스의 가더</td><td data-label="AC">2</td><td data-label="옵션">DEX+2 대미지감소+1 추가명중+3 추가대미지+3</td><td data-label="안전인첸">0</td><td data-label="클래스">요</td><td data-label="종류">가더</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">우그누스</td></tr>
+<tr><td data-label="아이템명">시어의심안</td><td data-label="AC">2</td><td data-label="옵션">INT+3 SP+3 MP+100 리덕+1</td><td data-label="안전인첸">6</td><td data-label="클래스">마</td><td data-label="종류">방패</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">시어</td></tr>
+<tr><td data-label="아이템명">고대 투사의 가더</td><td data-label="AC">0</td><td data-label="옵션">명중-1 HP+80</td><td data-label="안전인첸">0</td><td data-label="클래스">기</td><td data-label="종류">가더</td><td data-label="비고">상점 드랍, +3/5/7 구간에 추타+1</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">고대 명궁의 가더</td><td data-label="AC">0</td><td data-label="옵션">명중-1 HP+80</td><td data-label="안전인첸">0</td><td data-label="클래스">요</td><td data-label="종류">가더</td><td data-label="비고">상점 드랍, +3/5/7 구간에 추타+1</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">마법사의 가더</td><td data-label="AC">0</td><td data-label="옵션">INT+1 MP+50</td><td data-label="안전인첸">0</td><td data-label="클래스">마</td><td data-label="종류">가더</td><td data-label="비고">상점 드랍, +3/5/7 구간에 SP+1</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">화령의가더</td><td data-label="AC">2</td><td data-label="옵션">STR+1 추타+1 명중+1</td><td data-label="안전인첸">0</td><td data-label="클래스">군기요마</td><td data-label="종류">가더</td><td data-label="비고">+3/5/7 구간에 추타/명중+1</td><td data-label="드랍몬스터">오만 5층</td></tr>
+<tr><td data-label="아이템명">수령의가더</td><td data-label="AC">2</td><td data-label="옵션">INT+1 SP+1 MP+100</td><td data-label="안전인첸">0</td><td data-label="클래스">군기요마</td><td data-label="종류">가더</td><td data-label="비고">+3/5/7 구간에 SP+1</td><td data-label="드랍몬스터">오만 6층</td></tr>
+<tr><td data-label="아이템명">풍령의가더</td><td data-label="AC">2</td><td data-label="옵션">DEX+1 추타+1 명중+1</td><td data-label="안전인첸">0</td><td data-label="클래스">군기요마</td><td data-label="종류">가더</td><td data-label="비고">+3/5/7 구간에 추타/명중+1</td><td data-label="드랍몬스터">오만 7층</td></tr>
+<tr><td data-label="아이템명">지령의가더</td><td data-label="AC">2</td><td data-label="옵션">리덕+2 HP+50</td><td data-label="안전인첸">0</td><td data-label="클래스">군기요마</td><td data-label="종류">가더</td><td data-label="비고">+3/5/7 구간에 리덕+1</td><td data-label="드랍몬스터">오만 8층</td></tr>
+<tr><td data-label="아이템명">흑장로의샌달</td><td data-label="AC">3</td><td data-label="옵션">INT+1 MP+25 엠틱+5 리덕+1</td><td data-label="안전인첸">4</td><td data-label="클래스">마</td><td data-label="종류">부츠</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">흑장로</td></tr>
+<tr><td data-label="아이템명">베레스의부츠</td><td data-label="AC">3</td><td data-label="옵션">STR+1 리덕+1</td><td data-label="안전인첸">6</td><td data-label="클래스">군기</td><td data-label="종류">부츠</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">베레스</td></tr>
+<tr><td data-label="아이템명">아이리스의부츠</td><td data-label="AC">4</td><td data-label="옵션">DEX+2 HP+30 리덕+1</td><td data-label="안전인첸">4</td><td data-label="클래스">요</td><td data-label="종류">부츠</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">아이리스</td></tr>
+<tr><td data-label="아이템명">혼돈의손길</td><td data-label="AC">3</td><td data-label="옵션">DEX+2 명중+2</td><td data-label="안전인첸">0</td><td data-label="클래스">요</td><td data-label="종류">장갑</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">혼돈</td></tr>
+<tr><td data-label="아이템명">혼돈의투구</td><td data-label="AC">3</td><td data-label="옵션">스턴내성+1 마방+5</td><td data-label="안전인첸">0</td><td data-label="클래스">군기요마</td><td data-label="종류">투구</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">혼돈</td></tr>
+<tr><td data-label="아이템명">발록의가면</td><td data-label="AC">5</td><td data-label="옵션">스턴적중+1 근/원 데미지+2 마방+5</td><td data-label="안전인첸">0</td><td data-label="클래스">군기</td><td data-label="종류">투구</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">발록</td></tr>
+<tr><td data-label="아이템명">발록의날개</td><td data-label="AC">5</td><td data-label="옵션">근/원 데미지+2 마방+5</td><td data-label="안전인첸">0</td><td data-label="클래스">군기요</td><td data-label="종류">망토</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">발록</td></tr>
+</tbody></table>
+</article>
+</section>
+<section data-group="accessory" data-label="악세서리">
+<article class="sheet"><h2 id="group-3-0">악세서리 정보</h2>
+<table aria-labelledby="group-3-0"><thead><tr><th scope="col">아이템명</th><th scope="col">AC</th><th scope="col">옵션</th><th scope="col">클래스</th><th scope="col">종류</th><th scope="col">비고</th><th scope="col">드랍몬스터</th></tr></thead>
+<tbody>
+<tr><td data-label="아이템명">투사의목걸이</td><td data-label="AC">2</td><td data-label="옵션">STR+2 HP+40 명중+2</td><td data-label="클래스">군기요마</td><td data-label="종류">목걸이</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">현자의목걸이</td><td data-label="AC">2</td><td data-label="옵션">INT+2 SP+1 MP+40</td><td data-label="클래스">군기요마</td><td data-label="종류">목걸이</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">사이하의목걸이</td><td data-label="AC">2</td><td data-label="옵션">DEX+2 HP/MP+20 명중+2</td><td data-label="클래스">군기요마</td><td data-label="종류">목걸이</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">신성한투사의목걸이</td><td data-label="AC">3</td><td data-label="옵션">STR+2 HP+100 명중+5 추타+2</td><td data-label="클래스">군기요마</td><td data-label="종류">목걸이</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">신성한현자의목걸이</td><td data-label="AC">3</td><td data-label="옵션">INT+2 SP+3 MP+100</td><td data-label="클래스">군기요마</td><td data-label="종류">목걸이</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">신성한사이하의목걸이</td><td data-label="AC">3</td><td data-label="옵션">DEX+2 HP/MP+50 명중+5 추타+2</td><td data-label="클래스">군기요마</td><td data-label="종류">목걸이</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">완력의반지</td><td data-label="AC">0</td><td data-label="옵션">STR+1 HP+30 추타+2 MR+10</td><td data-label="클래스">군기요마</td><td data-label="종류">반지</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">지식의반지</td><td data-label="AC">0</td><td data-label="옵션">INT+1 HP+30 SP+1 MR+10</td><td data-label="클래스">군기요마</td><td data-label="종류">반지</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">민첩의반지</td><td data-label="AC">0</td><td data-label="옵션">DEX+1 HP+30 추타+2 MR+10</td><td data-label="클래스">군기요마</td><td data-label="종류">반지</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">제니스의반지</td><td data-label="AC">1</td><td data-label="옵션">힘덱인+2 HP+80 추타+2 MR+10 리덕+2</td><td data-label="클래스">군기요마</td><td data-label="종류">반지</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">제니스퀸</td></tr>
+<tr><td data-label="아이템명">리치의반지</td><td data-label="AC">3</td><td data-label="옵션">INT+2 HP+80 SP+2 마법적중+5</td><td data-label="클래스">군기요마</td><td data-label="종류">반지</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">리치</td></tr>
+<tr><td data-label="아이템명">사신의반지</td><td data-label="AC">5</td><td data-label="옵션">힘덱+2 HP+80 명중+3 추타+3 스턴적중+5</td><td data-label="클래스">군기요마</td><td data-label="종류">반지</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">그림리퍼</td></tr>
+<tr><td data-label="아이템명">신성한완력의반지</td><td data-label="AC">2</td><td data-label="옵션">STR+2 HP+80 추타+3 MR+10</td><td data-label="클래스">군기요마</td><td data-label="종류">반지</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">신성한민첩의반지</td><td data-label="AC">2</td><td data-label="옵션">DEX+2 HP+80 추타+3 MR+10</td><td data-label="클래스">군기요마</td><td data-label="종류">반지</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">신성한지식의반지</td><td data-label="AC">2</td><td data-label="옵션">INT+2 HP+80 SP+2 MR+10</td><td data-label="클래스">군기요마</td><td data-label="종류">반지</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">오우거의벨트</td><td data-label="AC">0</td><td data-label="옵션">리덕+1 무게+1000</td><td data-label="클래스">군기요마</td><td data-label="종류">벨트</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">오우거</td></tr>
+<tr><td data-label="아이템명">오우거킹의벨트</td><td data-label="AC">5</td><td data-label="옵션">HP+100 리덕+7 무게+1200</td><td data-label="클래스">군기요마</td><td data-label="종류">벨트</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">오우거킹</td></tr>
+<tr><td data-label="아이템명">타이탄의벨트</td><td data-label="AC">0</td><td data-label="옵션">리덕션+2 무게+1500</td><td data-label="클래스">군기요마</td><td data-label="종류">벨트</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">에이션트자이언트</td></tr>
+<tr><td data-label="아이템명">에이션트자이언트의반지(벨트)</td><td data-label="AC">3</td><td data-label="옵션">힘덱인+3 리덕+2 무게+1200</td><td data-label="클래스">군기요마</td><td data-label="종류">벨트</td><td data-label="비고">드랍</td><td data-label="드랍몬스터">에이션트자이언트</td></tr>
+<tr><td data-label="아이템명">완력의벨트</td><td data-label="AC">2</td><td data-label="옵션">STR+1 리덕+2 HP+50 무게+1200</td><td data-label="클래스">군기요마</td><td data-label="종류">벨트</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">민첩의벨트</td><td data-label="AC">2</td><td data-label="옵션">DEX+1 HP/MP+25 리덕+2 무게+1200</td><td data-label="클래스">군기요마</td><td data-label="종류">벨트</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">지식의벨트</td><td data-label="AC">2</td><td data-label="옵션">INT+1 MP+50 리덕+2 무게+1200</td><td data-label="클래스">군기요마</td><td data-label="종류">벨트</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">신성한완력의벨트</td><td data-label="AC">3</td><td data-label="옵션">STR+2 HP+100 리덕+5 무게+1200</td><td data-label="클래스">군기요마</td><td data-label="종류">벨트</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">신성한민첩의벨트</td><td data-label="AC">3</td><td data-label="옵션">DEX+2 HP/MP+50 리덕+5 무게+1200</td><td data-label="클래스">군기요마</td><td data-label="종류">벨트</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">신성한지식의벨트</td><td data-label="AC">3</td><td data-label="옵션">INT+2 MP+100 리덕+5 무게+1200</td><td data-label="클래스">군기요마</td><td data-label="종류">벨트</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">춤추는귀걸이</td><td data-label="AC">1</td><td data-label="옵션">HP+50 MP+30 리덕션+1 물약회복량+5%</td><td data-label="클래스">군기요마</td><td data-label="종류">귀걸이</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">쌍둥이귀걸이</td><td data-label="AC">1</td><td data-label="옵션">HP+50 MP+30 리덕션+1 물약회복량+7%</td><td data-label="클래스">군기요마</td><td data-label="종류">귀걸이</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">축제의귀걸이</td><td data-label="AC">2</td><td data-label="옵션">HP+50 MP+30 리덕션+2 물약회복량+9%</td><td data-label="클래스">군기요마</td><td data-label="종류">귀걸이</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">절정의귀걸이</td><td data-label="AC">3</td><td data-label="옵션">HP+50 MP+30 리덕션+2 물약회복량+11%</td><td data-label="클래스">군기요마</td><td data-label="종류">귀걸이</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">폭주의귀걸이</td><td data-label="AC">3</td><td data-label="옵션">HP+80 MP+50 리덕션+2 물약회복량+13% 근/원 추타 2 SP+1</td><td data-label="클래스">군기요마</td><td data-label="종류">귀걸이</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">환마의귀걸이</td><td data-label="AC">3</td><td data-label="옵션">HP+100 MP+80 리덕션+3 물약회복량+15% 근/원 추타 3 SP+1</td><td data-label="클래스">군기요마</td><td data-label="종류">귀걸이</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">일족의귀걸이</td><td data-label="AC">3</td><td data-label="옵션">HP+150 MP+100 리덕션+4 물약회복량+17% 근/원 추타 4 SP+2</td><td data-label="클래스">군기요마</td><td data-label="종류">귀걸이</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">노예의귀걸이</td><td data-label="AC">3</td><td data-label="옵션">HP+200 MP+150 리덕션+5 물약회복량+20% 근/원 추타 5 SP+3</td><td data-label="클래스">군기요마</td><td data-label="종류">귀걸이</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+</tbody></table>
+</article>
+</section>
+<section data-group="doll" data-label="인형">
+<article class="sheet"><h2 id="group-4-0">1단계 마법인형</h2>
+<table aria-labelledby="group-4-0"><thead><tr><th scope="col">인형명</th><th scope="col">소환효과</th><th scope="col">비고</th></tr></thead>
+<tbody>
+<tr><td data-label="인형명">돌골렘</td><td data-label="소환효과">리덕션</td><td data-label="비고">마법인형주머니</td></tr>
+<tr><td data-label="인형명">늑대인간</td><td data-label="소환효과">근거리대미지+15(확률)</td><td data-label="비고">마법인형주머니</td></tr>
+<tr><td data-label="인형명">버그베어</td><td data-label="소환효과">소지 무게 증가+500</td><td data-label="비고">마법인형주머니</td></tr>
+<tr><td data-label="인형명">크러스트시안</td><td data-label="소환효과">원거리대미지+15(확률)</td><td data-label="비고">마법인형주머니</td></tr>
+<tr><td data-label="인형명">에티</td><td data-label="소환효과">AC-3, 마법치명타+1%</td><td data-label="비고">마법인형주머니</td></tr>
+</tbody></table>
+</article>
+<article class="sheet"><h2 id="group-4-1">2단계 마법인형</h2>
+<table aria-labelledby="group-4-1"><thead><tr><th scope="col">인형명</th><th scope="col">소환효과</th><th scope="col">비고</th></tr></thead>
+<tbody>
+<tr><td data-label="인형명">서큐버스</td><td data-label="소환효과">MP회복+15(64초)</td><td data-label="비고">합성</td></tr>
+<tr><td data-label="인형명">장로</td><td data-label="소환효과">MP회복+15(64초)</td><td data-label="비고">합성</td></tr>
+<tr><td data-label="인형명">라바골렘</td><td data-label="소환효과">근거리대미지+1, 리덕션+1</td><td data-label="비고">합성</td></tr>
+<tr><td data-label="인형명">코카트리스</td><td data-label="소환효과">원거리대미지+1, 원거리명중+1</td><td data-label="비고">합성</td></tr>
+<tr><td data-label="인형명">인어</td><td data-label="소환효과">경험치+5%</td><td data-label="비고">합성</td></tr>
+<tr><td data-label="인형명">눈사람</td><td data-label="소환효과">근거리대미지+1, 근거리명중+1</td><td data-label="비고">합성</td></tr>
+</tbody></table>
+</article>
+<article class="sheet"><h2 id="group-4-2">3단계 마법인형</h2>
+<table aria-labelledby="group-4-2"><thead><tr><th scope="col">인형명</th><th scope="col">소환효과</th><th scope="col">비고</th></tr></thead>
+<tbody>
+<tr><td data-label="인형명">다이아몬드골렘</td><td data-label="소환효과">리덕션+2, PVP리덕션+1</td><td data-label="비고">합성</td></tr>
+<tr><td data-label="인형명">킹버그베어</td><td data-label="소환효과">스턴내성+8, MP회복+10(64초)</td><td data-label="비고">합성</td></tr>
+<tr><td data-label="인형명">드레이크</td><td data-label="소환효과">원거리대미지+2, MP회복+6(64초)</td><td data-label="비고">합성</td></tr>
+<tr><td data-label="인형명">흑장로</td><td data-label="소환효과">MP회복+15(64초), 콜라이트닝 발동(확률)</td><td data-label="비고">합성</td></tr>
+<tr><td data-label="인형명">서큐버스퀸</td><td data-label="소환효과">SP+1, MP회복+15(64초)</td><td data-label="비고">합성</td></tr>
+<tr><td data-label="인형명">자이언트</td><td data-label="소환효과">리덕션+1, 경험치+10%</td><td data-label="비고">합성</td></tr>
+</tbody></table>
+</article>
+<article class="sheet"><h2 id="group-4-3">4단계 마법인형</h2>
+<table aria-labelledby="group-4-3"><thead><tr><th scope="col">인형명</th><th scope="col">소환효과</th><th scope="col">비고</th></tr></thead>
+<tbody>
+<tr><td data-label="인형명">나이트발드</td><td data-label="소환효과">근거리대미지+2, 근거리명중+2, 스턴명중+5</td><td data-label="비고">합성, 드랍</td></tr>
+<tr><td data-label="인형명">아이리스</td><td data-label="소환효과">PVP대미지+5, 리덕션+3</td><td data-label="비고">합성, 드랍</td></tr>
+<tr><td data-label="인형명">사이클롭스</td><td data-label="소환효과">근거리대미지+2, 근거리명중+2, 스턴내성+12</td><td data-label="비고">합성</td></tr>
+<tr><td data-label="인형명">시어</td><td data-label="소환효과">원거리대미지+5, HP회복30(32초)</td><td data-label="비고">합성, 드랍</td></tr>
+<tr><td data-label="인형명">뱀파이어</td><td data-label="소환효과">PVP대미지+3, HP회복30(32초)</td><td data-label="비고">합성, 드랍</td></tr>
+<tr><td data-label="인형명">리치</td><td data-label="소환효과">SP+2, 최대HP+80</td><td data-label="비고">합성, 드랍</td></tr>
+<tr><td data-label="인형명">머미로드</td><td data-label="소환효과">리덕션2, MP회복15(64초), 경험치+15%</td><td data-label="비고">합성, 드랍</td></tr>
+</tbody></table>
+</article>
+<article class="sheet"><h2 id="group-4-4">5단계 마법인형</h2>
+<table aria-labelledby="group-4-4"><thead><tr><th scope="col">인형명</th><th scope="col">소환효과</th><th scope="col">비고</th></tr></thead>
+<tbody>
+<tr><td data-label="인형명">데스나이트</td><td data-label="소환효과">리덕션+5, 경험치+20%, 헬파이어 발동(확률)</td><td data-label="비고">합성, 드랍</td></tr>
+<tr><td data-label="인형명">데몬</td><td data-label="소환효과">스턴명중+10, 스턴내성+12</td><td data-label="비고">합성, 드랍</td></tr>
+<tr><td data-label="인형명">커츠</td><td data-label="소환효과">근/원거리대미지+3, 리덕션+3, 스턴내성+10</td><td data-label="비고">합성, 드랍</td></tr>
+<tr><td data-label="인형명">얼음여왕</td><td data-label="소환효과">원거리대미지+5, 원거리명중+5, 스턴내성+10</td><td data-label="비고">합성, 드랍</td></tr>
+<tr><td data-label="인형명">바란카</td><td data-label="소환효과">스턴내성+10, 근/원거리 치명타+10%</td><td data-label="비고">합성</td></tr>
+<tr><td data-label="인형명">타락</td><td data-label="소환효과">SP+3, 마법명중+5, 스턴내성+10</td><td data-label="비고">합성, 드랍</td></tr>
+</tbody></table>
+</article>
+<article class="sheet"><h2 id="group-4-5">용인형</h2>
+<table aria-labelledby="group-4-5"><thead><tr><th scope="col">인형명</th><th scope="col">소환효과</th><th scope="col">비고</th></tr></thead>
+<tbody>
+<tr><td data-label="인형명">발라카스</td><td data-label="소환효과">근거리대미지+6, 근거리명중+10, 근거리치명타+5%, 스턴명중+12, MP회복+5(64초)</td><td data-label="비고">합성, 드랍</td></tr>
+<tr><td data-label="인형명">안타라스</td><td data-label="소환효과">리덕션+8, MP회복+15(64초), 경험치보너스+25%</td><td data-label="비고">합성, 드랍</td></tr>
+<tr><td data-label="인형명">린드비오르</td><td data-label="소환효과">원거리대미지+6, 원거리명중+10, 원거리치명타+5%, 스턴내성+10, MP회복+10(64초)</td><td data-label="비고">합성, 드랍</td></tr>
+<tr><td data-label="인형명">파푸리온</td><td data-label="소환효과">SP+6, 마법명중+9, 스턴내성+10, MP회복+20(64초)</td><td data-label="비고">합성, 드랍</td></tr>
+</tbody></table>
+</article>
+</section>
+<section data-group="rune" data-label="룬">
+<article class="sheet"><h2 id="group-5-0">룬 정보</h2>
+<table aria-labelledby="group-5-0"><thead><tr><th scope="col">아이템명</th><th scope="col">AC</th><th scope="col">옵션</th><th scope="col">클래스</th><th scope="col">종류</th><th scope="col">비고</th><th scope="col">드랍몬스터</th></tr></thead>
+<tbody>
+<tr><td data-label="아이템명">정화의문장</td><td data-label="AC">2</td><td data-label="옵션">리덕+2 HP+100 물약회복량+10%</td><td data-label="클래스">군기요마</td><td data-label="종류">룬</td><td data-label="비고">인첸불가 소지시적용</td><td data-label="드랍몬스터">혼돈</td></tr>
+<tr><td data-label="아이템명">증오의문장</td><td data-label="AC">2</td><td data-label="옵션">pvp데미지+5 pvp리덕+5 근/원 치명타+2%</td><td data-label="클래스">군기요마</td><td data-label="종류">룬</td><td data-label="비고">인첸불가 소지시적용</td><td data-label="드랍몬스터">발록</td></tr>
+<tr><td data-label="아이템명">피닉스의 깃털</td><td data-label="AC">0</td><td data-label="옵션">원거리 치명타+2% PVP데미지/리덕션+2</td><td data-label="클래스">요</td><td data-label="종류">룬</td><td data-label="비고">인첸불가 소지시적용</td><td data-label="드랍몬스터">피닉스</td></tr>
+<tr><td data-label="아이템명">탐욕의구슬</td><td data-label="AC">0</td><td data-label="옵션">마법치명타+2% MP+100 SP+1</td><td data-label="클래스">마</td><td data-label="종류">룬</td><td data-label="비고">인첸불가 소지시적용</td><td data-label="드랍몬스터">데몬</td></tr>
+<tr><td data-label="아이템명">심연의 보주</td><td data-label="AC">3</td><td data-label="옵션">힘/덱/인+1 HP+50 MP+50 리덕션+1</td><td data-label="클래스">올</td><td data-label="종류">룬</td><td data-label="비고">인첸불가 소지시적용</td><td data-label="드랍몬스터">심연의주인</td></tr>
+<tr><td data-label="아이템명">흑기사의서약</td><td data-label="AC">2</td><td data-label="옵션">근명/근뎀+2 HP+50 리덕션+2</td><td data-label="클래스">기군</td><td data-label="종류">룬</td><td data-label="비고">인첸불가 소지시적용</td><td data-label="드랍몬스터">커츠</td></tr>
+<tr><td data-label="아이템명">윤디네의 마력 룬 (+0)</td><td data-label="AC">0</td><td data-label="옵션">INT+1 SP+1 MP회복+5</td><td data-label="클래스">마</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">윤디네의 마력 룬 (+1)</td><td data-label="AC">0</td><td data-label="옵션">INT+1 SP+1 MP회복+6</td><td data-label="클래스">마</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">윤디네의 마력 룬 (+2)</td><td data-label="AC">0</td><td data-label="옵션">INT+1 SP+1 MP회복+6 MP+30</td><td data-label="클래스">마</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">윤디네의 마력 룬 (+3)</td><td data-label="AC">0</td><td data-label="옵션">INT+2 SP+1 MP회복+6 MP+30</td><td data-label="클래스">마</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">윤디네의 마력 룬 (+4)</td><td data-label="AC">0</td><td data-label="옵션">INT+2 SP+1 MP회복+6 MP+50</td><td data-label="클래스">마</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">윤디네의 마력 룬 (+5)</td><td data-label="AC">0</td><td data-label="옵션">INT+2 SP+2 MP회복+6 MP+50</td><td data-label="클래스">마</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">윤디네의 마력 룬 (+6)</td><td data-label="AC">0</td><td data-label="옵션">INT+2 SP+2 MP회복+8 MP+100 마법치명타+1%</td><td data-label="클래스">마</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">윤디네의 마력 룬 (+7)</td><td data-label="AC">0</td><td data-label="옵션">INT+3 SP+3 MP회복+10 MP+150 마법치명타+3%</td><td data-label="클래스">마</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">실프의 신속 룬 (+0)</td><td data-label="AC">0</td><td data-label="옵션">DEX+1 원거리명중+2</td><td data-label="클래스">요</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">실프의 신속 룬 (+1)</td><td data-label="AC">0</td><td data-label="옵션">DEX+1 원거리명중+2 원거리데미지+1</td><td data-label="클래스">요</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">실프의 신속 룬 (+2)</td><td data-label="AC">0</td><td data-label="옵션">DEX+1 원거리명중+3 원거리데미지+1</td><td data-label="클래스">요</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">실프의 신속 룬 (+3)</td><td data-label="AC">0</td><td data-label="옵션">DEX+2 원거리명중+3 원거리데미지+1</td><td data-label="클래스">요</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">실프의 신속 룬 (+4)</td><td data-label="AC">0</td><td data-label="옵션">DEX+2 원거리명중+3 원거리데미지+2</td><td data-label="클래스">요</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">실프의 신속 룬 (+5)</td><td data-label="AC">0</td><td data-label="옵션">DEX+2 원거리명중+4 원거리데미지+2</td><td data-label="클래스">요</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">실프의 신속 룬 (+6)</td><td data-label="AC">0</td><td data-label="옵션">DEX+2 원거리명중+4 원거리데미지+3 원치명타+1%</td><td data-label="클래스">요</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">실프의 신속 룬 (+7)</td><td data-label="AC">0</td><td data-label="옵션">DEX+3 원거리명중+4 원거리데미지+5 원치명타+3%</td><td data-label="클래스">요</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">클레이의 수호 룬 (+0)</td><td data-label="AC">0</td><td data-label="옵션">리덕션+1 HP+50</td><td data-label="클래스">올</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">클레이의 수호 룬 (+1)</td><td data-label="AC">0</td><td data-label="옵션">리덕션+1 HP+70</td><td data-label="클래스">올</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">클레이의 수호 룬 (+2)</td><td data-label="AC">0</td><td data-label="옵션">리덕션+1 HP+80</td><td data-label="클래스">올</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">클레이의 수호 룬 (+3)</td><td data-label="AC">0</td><td data-label="옵션">리덕션+2 HP+90</td><td data-label="클래스">올</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">클레이의 수호 룬 (+4)</td><td data-label="AC">0</td><td data-label="옵션">리덕션+2 HP+100</td><td data-label="클래스">올</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">클레이의 수호 룬 (+5)</td><td data-label="AC">1</td><td data-label="옵션">리덕션+2 HP+120</td><td data-label="클래스">올</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">클레이의 수호 룬 (+6)</td><td data-label="AC">2</td><td data-label="옵션">리덕션+3 HP+150</td><td data-label="클래스">올</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">클레이의 수호 룬 (+7)</td><td data-label="AC">3</td><td data-label="옵션">리덕션+5 HP+180</td><td data-label="클래스">올</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">이그니스의 투지 룬 (+0)</td><td data-label="AC">0</td><td data-label="옵션">STR+1 근거리명중+2</td><td data-label="클래스">기군</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">이그니스의 투지 룬 (+1)</td><td data-label="AC">0</td><td data-label="옵션">STR+1 근거리명중+2 근거리데미지+1</td><td data-label="클래스">기군</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">이그니스의 투지 룬 (+2)</td><td data-label="AC">0</td><td data-label="옵션">STR+1 근거리명중+3 근거리데미지+1</td><td data-label="클래스">기군</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">이그니스의 투지 룬 (+3)</td><td data-label="AC">0</td><td data-label="옵션">STR+2 근거리명중+3 근거리데미지+1</td><td data-label="클래스">기군</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">이그니스의 투지 룬 (+4)</td><td data-label="AC">0</td><td data-label="옵션">STR+2 근거리명중+3 근거리데미지+2</td><td data-label="클래스">기군</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">이그니스의 투지 룬 (+5)</td><td data-label="AC">0</td><td data-label="옵션">STR+2 근거리명중+4 근거리데미지+2</td><td data-label="클래스">기군</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">이그니스의 투지 룬 (+6)</td><td data-label="AC">0</td><td data-label="옵션">STR+2 근거리명중+4 근거리데미지+3 근치명타+1%</td><td data-label="클래스">기군</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+<tr><td data-label="아이템명">이그니스의 투지 룬 (+7)</td><td data-label="AC">0</td><td data-label="옵션">STR+3 근거리명중+4 근거리데미지+5 근치명타+3%</td><td data-label="클래스">기군</td><td data-label="종류">룬</td><td data-label="비고">제작</td><td data-label="드랍몬스터">-</td></tr>
+</tbody></table>
+</article>
+</section>
+<section data-group="rare" data-label="레어템 고인챈트">
+<article class="sheet"><h2 id="group-6-0">레어템 고인챈트 정보</h2>
+<table aria-labelledby="group-6-0"><thead><tr><th scope="col">아이템명</th><th scope="col">인첸트 적용 수치</th><th scope="col">인첸당 적용 옵션</th><th scope="col">공통 적용 옵션</th></tr></thead>
+<tbody>
+<tr><td data-label="아이템명">대마법사모자</td><td data-label="인첸트 적용 수치">7</td><td data-label="인첸당 적용 옵션">SP+1 / 엠틱+5</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">지휘관의투구</td><td data-label="인첸트 적용 수치">7</td><td data-label="인첸당 적용 옵션">스턴적중+2</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">신성한마법방어투구</td><td data-label="인첸트 적용 수치">7</td><td data-label="인첸당 적용 옵션">리덕+2</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">실프의티셔츠</td><td data-label="인첸트 적용 수치">6</td><td data-label="인첸당 적용 옵션">스턴내성+2</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">흑장로의로브</td><td data-label="인첸트 적용 수치">7</td><td data-label="인첸당 적용 옵션">엠틱+5</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">리치로브</td><td data-label="인첸트 적용 수치">7</td><td data-label="인첸당 적용 옵션">엠틱+5 / 마법치명타+2</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">발라카스의마갑주</td><td data-label="인첸트 적용 수치">7</td><td data-label="인첸당 적용 옵션">근/원데미지+2 / SP+1</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">안타라스의마갑주</td><td data-label="인첸트 적용 수치">7</td><td data-label="인첸당 적용 옵션">리덕+2</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">린드비오르의마갑주</td><td data-label="인첸트 적용 수치">7</td><td data-label="인첸당 적용 옵션">가호발동확률 추가+2%</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">파푸리온의마갑주</td><td data-label="인첸트 적용 수치">7</td><td data-label="인첸당 적용 옵션">가호발동확률 추가+2%</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">여왕개미의금빛날개</td><td data-label="인첸트 적용 수치">7</td><td data-label="인첸당 적용 옵션">리덕+2</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">여왕개미의은빛날개</td><td data-label="인첸트 적용 수치">7</td><td data-label="인첸당 적용 옵션">리덕+2</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">뱀파이어의망토</td><td data-label="인첸트 적용 수치">7</td><td data-label="인첸당 적용 옵션">리덕+2</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">격분의장갑</td><td data-label="인첸트 적용 수치">8</td><td data-label="인첸당 적용 옵션">명중/추타+2 근치명타+2</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">머미로드의장갑</td><td data-label="인첸트 적용 수치">7</td><td data-label="인첸당 적용 옵션">마법치명타+2</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">반역자의방패</td><td data-label="인첸트 적용 수치">7</td><td data-label="인첸당 적용 옵션">리덕+2</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">시어의심안</td><td data-label="인첸트 적용 수치">8</td><td data-label="인첸당 적용 옵션">마법치명타+2</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">흑장로의샌달</td><td data-label="인첸트 적용 수치">7</td><td data-label="인첸당 적용 옵션">SP+1</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">베레스의부츠</td><td data-label="인첸트 적용 수치">8</td><td data-label="인첸당 적용 옵션">리덕+1 / 공성 추타+2</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">아이리스의부츠</td><td data-label="인첸트 적용 수치">7</td><td data-label="인첸당 적용 옵션">원뎀+2 / 원명+2 원치명타+2</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">머미로드의왕관</td><td data-label="인첸트 적용 수치">7</td><td data-label="인첸당 적용 옵션">원뎀+2 / 원명+2 원치명타+2</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">혼돈의손길</td><td data-label="인첸트 적용 수치">1</td><td data-label="인첸당 적용 옵션">명중+1 원거리데미지+1</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">혼돈의투구</td><td data-label="인첸트 적용 수치">1</td><td data-label="인첸당 적용 옵션">스턴내성+2 리덕+1</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">발록의가면</td><td data-label="인첸트 적용 수치">1</td><td data-label="인첸당 적용 옵션">스턴적중+2 근/원 치명타+2% 근/원데미지+1</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">발록의날개</td><td data-label="인첸트 적용 수치">1</td><td data-label="인첸당 적용 옵션">근/원 치명타+2% 근/원 데미지+1</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">쿠거의가더</td><td data-label="인첸트 적용 수치">1</td><td data-label="인첸당 적용 옵션">명중/근뎀+1</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">쿠거의가더</td><td data-label="인첸트 적용 수치">3</td><td data-label="인첸당 적용 옵션">명중/근뎀+2 스턴적중+1</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">쿠거의가더</td><td data-label="인첸트 적용 수치">5</td><td data-label="인첸당 적용 옵션">명중/근뎀+3 스턴적중+3</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">쿠거의가더</td><td data-label="인첸트 적용 수치">7</td><td data-label="인첸당 적용 옵션">명중/근뎀+5 스턴적중+5</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">우그누스의가더</td><td data-label="인첸트 적용 수치">1</td><td data-label="인첸당 적용 옵션">명중/원뎀+1</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">우그누스의가더</td><td data-label="인첸트 적용 수치">3</td><td data-label="인첸당 적용 옵션">명중/원뎀+2 원크리+1</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">우그누스의가더</td><td data-label="인첸트 적용 수치">5</td><td data-label="인첸당 적용 옵션">명중/원뎀+3 원크리+3</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+<tr><td data-label="아이템명">우그누스의가더</td><td data-label="인첸트 적용 수치">7</td><td data-label="인첸당 적용 옵션">명중/원뎀+3 원크리+5</td><td data-label="공통 적용 옵션">HP/MP+30, PVP데미지/리덕+1</td></tr>
+</tbody></table>
+</article>
+</section>
+<section data-group="eye" data-label="마안">
+<article class="sheet"><h2 id="group-7-0">마안 정보</h2>
+<table aria-labelledby="group-7-0"><thead><tr><th scope="col">아이템명</th><th scope="col">효과</th></tr></thead>
+<tbody>
+<tr><td data-label="아이템명">수룡의마안</td><td data-label="효과">일정확률 마법데미지 50% 감소</td></tr>
+<tr><td data-label="아이템명">풍룡의마안</td><td data-label="효과">마법치명타 +1%</td></tr>
+<tr><td data-label="아이템명">지룡의마안</td><td data-label="효과">일정확률 근접회피율 상승</td></tr>
+<tr><td data-label="아이템명">화룡의마안</td><td data-label="효과">근/원거리 데미지+2, 스턴내성+3</td></tr>
+<tr><td data-label="아이템명">탄생의마안</td><td data-label="효과">일정확률 근접회피율 상승, 마법데미지 50% 감소</td></tr>
+<tr><td data-label="아이템명">형상의마안</td><td data-label="효과">근접회피율 상승, 일정확률 마법대미지 50% 감소, 스턴내성+3, 공성/추타+3(근/원거리), HP/MP+50, 근/원/마 치명타 2%</td></tr>
+<tr><td data-label="아이템명">생명의마안</td><td data-label="효과">근접회피율 상승, 일정확률 마법대미지 50% 감소, 스턴내성+5, 공성/추타+3(근/원거리), HP/MP+100, PVP데미지+5, PVP리덕+5, 근/원/마 치명타 5%</td></tr>
+</tbody></table>
+</article>
+</section>
+
+      <div class="no-match" hidden><p>조건에 맞는 항목이 없습니다.</p><button type="button" class="btn btn-ghost">전체 보기</button></div>
+    </div>
+    <a class="back-top" href="#main" aria-label="맨 위로"><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M5 12l7-7 7 7M12 5v16"/></svg></a>
+  </div>
+</main>
+<footer id="site-footer"></footer>
+</body></html>
