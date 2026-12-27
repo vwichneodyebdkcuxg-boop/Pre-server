@@ -33,10 +33,10 @@
 <script defer src="site-shell.js?v=9"></script>
 <script defer src="motion.js?v=9"></script>
 <script defer src="gate-intro.js?v=9"></script>
-<script defer src="home.js?v=9"></script>
+<script defer src="home.js?v=10"></script>
 <script defer src="fire-effect.js?v=9"></script>
 <script defer src="banner.js?v=9"></script>
-<link rel="stylesheet" href="regalia.css?v=9">
+<link rel="stylesheet" href="regalia.css?v=10">
 <link rel="icon" href="crest.svg" type="image/svg+xml">
 </head>
 <body>
@@ -179,7 +179,10 @@
     <p class="renew-label">2.0 덕배서버 공지</p>
     <h2 id="renew-title">홈페이지 리뉴얼 공사 중입니다.</h2>
     <p id="renew-desc"><strong>아이템 정보와 인챈트, 합성 정보</strong>는<br> 실제 게임과 무관합니다.</p>
-    <button type="submit" class="btn btn-primary" autofocus>확인</button>
+    <div class="renew-actions">
+      <button type="submit" class="btn btn-ghost" value="today">오늘 하루 보지 않기</button>
+      <button type="submit" class="btn btn-primary" value="ok" autofocus>확인</button>
+    </div>
   </form>
 </dialog>
 <footer id="site-footer"></footer>

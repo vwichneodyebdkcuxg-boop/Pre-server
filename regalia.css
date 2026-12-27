@@ -154,7 +154,11 @@ html:has(#renew[open]) {overflow:hidden}
 #renew h2 {font:800 clamp(1.18rem,5.1vw,1.76rem)/1.5 var(--head-font);letter-spacing:-.06em;text-wrap:balance}
 #renew-desc {margin:20px auto 26px;font-size:clamp(.94rem,3.75vw,1.1rem);line-height:1.8}
 #renew-desc strong {color:var(--gold)}
-#renew .btn {min-width:180px}
+.renew-actions {display:grid;grid-template-columns:1.45fr 1fr;gap:12px;max-width:370px;margin-inline:auto}
+#renew .btn {min-width:0;padding-inline:8px;font-size:clamp(.88rem,3.6vw,1rem)}
+@media(max-width:360px) {
+ .renew-actions {grid-template-columns:1fr;gap:9px}
+}
 .renew-reminder {margin:0 auto 26px;font-size:.97rem;text-align:center;line-height:1.85}
 .renew-reminder strong {color:var(--gold);margin-right:10px}
 @keyframes notice-in {from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}

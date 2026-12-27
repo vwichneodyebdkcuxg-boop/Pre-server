@@ -3,16 +3,29 @@
   const dialog = document.getElementById('renew');
   const trigger = document.querySelector('.renew-open');
   const key = 'deokbae:renew-notice:1';
+  const hideKey = key + ':hide-date';
+  // Follow the visitor's calendar day, including timezone and DST changes.
+  function localDay() {
+    const date = new Date();
+    return [date.getFullYear(), date.getMonth()+1, date.getDate()].join('-');
+  }
   function showNotice() {
     if (!dialog.open) dialog.showModal();
   }
   if (dialog?.showModal) {
     trigger.addEventListener('click', showNotice);
-    dialog.addEventListener('close', () => {
-      try { sessionStorage.setItem(key, 'read'); } catch {}
+    // Only an explicit choice persists across tabs. Escape never repeats a previous choice.
+    dialog.querySelector('form').addEventListener('submit', event => {
+      if (event.submitter?.value !== 'today') return;
+      try { localStorage.setItem(hideKey, localDay()); } catch {}
     });
+    dialog.addEventListener('close', () => {
+      try { sessionStorage.setItem(key, localDay()); } catch {}
+    });
+    const today = localDay();
     let seen = false;
-    try { seen = !!sessionStorage.getItem(key); } catch {}
+    try { seen = localStorage.getItem(hideKey) === today; } catch {}
+    try { seen ||= sessionStorage.getItem(key) === today; } catch {}
     if (!seen) {
       if (document.documentElement.hasAttribute('data-gate-intro')) {
         document.addEventListener('deokbae:intro-end', showNotice, { once: true });
