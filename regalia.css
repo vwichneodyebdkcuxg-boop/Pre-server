@@ -142,23 +142,6 @@ button, a, input {touch-action:manipulation}
 .wilds:is([data-land=crypt],[data-land=aurora]) .sparks i {background:#fff;--spark:#23eaff}
 @keyframes drift {0%,100% {opacity:0} 21%,63% {opacity:.9} 50% {transform:translate(21px,-74px) rotate(68deg)} 100% {transform:translate(-17px,-175px) rotate(140deg)}}
 
-/* The notice is presented after the gate and can be reopened from news. */
-html:has(#renew[open]) {overflow:hidden}
-#renew {position:fixed;width:min(500px,calc(100% - 30px));max-width:none;max-height:calc(100dvh - 30px);margin:auto;padding:6px;text-align:center;border:2px solid var(--gold);color:white;background:#000;box-shadow:0 12px 100px #000}
-#renew[open] {animation:notice-in .35s ease-out both}
-#renew::backdrop {background:#000a}
-#renew form {padding:26px 12px 34px;border:1px solid var(--gold);background:linear-gradient(0deg,#000 55%,#0008),url('realm-oath-small.webp') 70% 0/cover}
-.renew-x {position:absolute;top:11px;right:11px;display:grid;place-items:center;width:44px;height:44px;color:#fff;border:none;background:none}
-.renew-x:hover {color:var(--gold)}
-.renew-label {color:var(--gold);margin:10px 0;font-weight:800;letter-spacing:.06em;font-size:.97rem}
-#renew h2 {font:800 clamp(1.18rem,5.1vw,1.76rem)/1.5 var(--head-font);letter-spacing:-.06em;text-wrap:balance}
-#renew-desc {margin:20px auto 26px;font-size:clamp(.94rem,3.75vw,1.1rem);line-height:1.8}
-#renew-desc strong {color:var(--gold)}
-.renew-actions {display:grid;grid-template-columns:1.45fr 1fr;gap:12px;max-width:370px;margin-inline:auto}
-#renew .btn {min-width:0;padding-inline:8px;font-size:clamp(.88rem,3.6vw,1rem)}
-@media(max-width:360px) {
- .renew-actions {grid-template-columns:1fr;gap:9px}
-}
 .renew-reminder {margin:0 auto 26px;font-size:.97rem;text-align:center;line-height:1.85}
 .renew-reminder strong {color:var(--gold);margin-right:10px}
 @keyframes notice-in {from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
@@ -313,3 +296,70 @@ html:has(#renew[open]) {overflow:hidden}
  .sparks {display:none}
  .wilds-art picture {transform:none}
 }
+/* Persistent line below both scenes */
+.home-hero-copy .home-lead {color:#fff;font-size:clamp(1rem,1.45vw,1.32rem);letter-spacing:.15em;margin:9px 0 4px}
+.home-hero h1 {margin:2px 0 8px}
+.classic-line {font:800 clamp(2rem,2.85vw,2.8rem)/1.4 var(--head-font);color:white;letter-spacing:-.068em;text-shadow:0 3px 6px #000,0 0 15px #000;text-wrap:balance}
+.classic-line strong {color:var(--gold);font-weight:900;white-space:nowrap;text-shadow:0 2px 6px #000,0 0 19px #ff890069}
+.home-server-rules {margin-top:18px}
+.home-banner-controls {position:static;justify-self:start;justify-content:center;width:min(100%,clamp(505px,44vw,655px));padding:0}
+.home-hero-inner {align-content:center;gap:18px;padding-block:42px}
+@media(max-width:930px) {
+ .home-banner-controls {width:min(100%,425px)}
+ .classic-line {font-size:1.85rem}
+}
+@media(max-width:700px) {
+ .home-banner-controls {width:100%}
+ .classic-line {font-size:clamp(1.32rem,6.25vw,2.32rem)}
+ .home-hero-copy .home-lead {font-size:clamp(.95rem,3.7vw,1.12rem);margin-block:5px}
+ .home-hero-inner,.home-hero-inner:has(.home-banner-controls:not([hidden])) {
+   padding-top:clamp(64px,calc(100svh - 588px),clamp(188px,55vw,312px));
+ }
+}
+@media(max-width:700px) and (max-height:710px) {
+ .home-server-rules {margin-top:10px;gap:4px}
+ .home-actions {margin-top:14px}
+ .blade img {width:43px;height:43px}
+ .home-hero-art {height:clamp(220px,42svh,310px)}
+ .home-hero h1 {margin-block:1px 4px}
+ .home-hero-copy .home-lead {margin-block:2px}
+}
+/* Fixed notice: deliberately non-modal. Navigation and scrolling remain available. */
+html {scroll-padding-bottom:calc(var(--notice-height,0px) + 28px)}
+body:has(#renew:not([hidden])) {padding-bottom:calc(var(--notice-height,0px) + 25px)}
+#renew,.renew-bell {
+ position:fixed;right:clamp(12px,2vw,34px);bottom:max(18px,env(safe-area-inset-bottom));z-index:9;
+ border:1px solid var(--gold);color:#fff;background:#000;
+ box-shadow:0 8px 34px #000c,inset 0 0 0 4px #000,inset 0 0 0 5px #ffd40066;
+ animation:notice-in .32s ease-out both;
+}
+#renew {width:min(368px,calc(100% - 24px));max-height:calc(100dvh - var(--header-height) - 34px);overflow:auto;padding:18px 22px 14px;text-align:left;
+ background:linear-gradient(0deg,#000 53%,#0009),linear-gradient(90deg,#000,transparent 80%),url('realm-oath-small.webp') 71% top/cover}
+#renew:focus-visible {outline:2px solid white;outline-offset:2px}
+.renew-brand {display:flex;align-items:center;gap:7px;color:var(--gold);font-size:.88rem;font-weight:800}
+.renew-x {position:absolute;top:7px;right:7px;width:44px;height:44px;color:white;border:0;background:none;display:grid;place-items:center}
+.renew-x:hover {color:var(--gold)}
+#renew h2 {font:800 1.29rem/1.5 var(--head-font);letter-spacing:-.062em;margin:10px 0 7px}
+#renew-desc {font-size:1rem;line-height:1.6}
+#renew-desc strong {color:var(--gold)}
+.renew-actions {border-top:1px solid #ffd40080;display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:14px;padding-top:8px}
+.renew-actions label {cursor:pointer;display:flex;align-items:center;gap:9px;min-height:44px;font-size:.9rem;color:#fff;font-weight:650}
+.renew-actions input {width:19px;height:19px;margin:0;accent-color:var(--gold);cursor:pointer}
+#renew .btn {min-height:42px;min-width:82px;padding:6px 12px;font-size:.91rem}
+.renew-bell {padding:10px 16px;min-height:45px;font-weight:800;color:var(--gold);font-size:.9rem}
+.renew-bell::before {content:"";display:inline-block;width:6px;height:6px;background:var(--gold);rotate:45deg;margin:0 8px 3px 0}
+body:has(#renew:not([hidden])) .back-top {bottom:calc(var(--notice-height,0px) + 27px)}
+body:has(.renew-bell:not([hidden])) .back-top {bottom:74px}
+@media(max-width:700px),(max-height:540px){
+ #renew {padding:12px 16px 10px;bottom:max(8px,env(safe-area-inset-bottom));right:10px;width:min(356px,calc(100% - 20px))}
+ .renew-brand {display:none}
+ #renew h2 {font-size:clamp(.99rem,4.48vw,1.16rem);margin:0 22px 7px 0}
+ .renew-x {top:2px;right:3px;width:38px;height:38px}
+ #renew-desc {font-size:.895rem;line-height:1.45}
+ #renew-desc br {display:none}
+ .renew-actions {margin-top:7px;padding-top:4px}
+ .renew-actions label {font-size:.87rem;gap:6px}
+ #renew .btn {min-width:69px;min-height:39px}
+}
+@media(max-width:360px) {#renew h2 {font-size:.94rem}}
+@media(max-height:370px) {#renew {max-height:52dvh}}

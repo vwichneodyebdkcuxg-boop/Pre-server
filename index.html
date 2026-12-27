@@ -33,11 +33,12 @@
 <script defer src="site-shell.js?v=9"></script>
 <script defer src="motion.js?v=9"></script>
 <script defer src="gate-intro.js?v=9"></script>
-<script defer src="home.js?v=10"></script>
+<script defer src="home.js?v=11"></script>
 <script defer src="fire-effect.js?v=9"></script>
-<script defer src="banner.js?v=9"></script>
-<link rel="stylesheet" href="regalia.css?v=10">
+<script defer src="banner.js?v=11"></script>
+<link rel="stylesheet" href="regalia.css?v=11">
 <link rel="icon" href="crest.svg" type="image/svg+xml">
+<script defer src="notice.js?v=11"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -56,9 +57,8 @@
         <div class="home-burn-stage" data-mode="title">
           <div class="home-burn-title">
             <div class="blade" aria-hidden="true"><img src="crest.svg" width="70" height="70" alt=""></div>
-            <h1 id="home-title"><span>2.0</span> 덕배서버</h1>
             <p class="home-lead">오리지날 그때의 낭만</p>
-
+            <h1 id="home-title"><span>2.0</span> 덕배서버</h1>
           </div>
           <figure class="home-burn-poster" aria-hidden="true">
             <picture>
@@ -68,6 +68,7 @@
             <figcaption><small>2.0 덕배서버</small><strong>타오르는 관문</strong></figcaption>
           </figure>
         </div>
+        <p class="classic-line">그 시절 본섭의 향수! <strong>하자배율</strong></p>
         <ul class="home-server-rules" aria-label="서버 운영 방향">
           <li>모든 게임 속 재화 <strong>유저 간 현금거래 가능</strong></li>
           <li>운영자는 서버 유지보수에만 최소한으로 관여합니다.</li>
@@ -111,7 +112,7 @@
           <a class="home-text-link" href="archive.html">공지·패치 전체</a>
         </div>
         <ul class="home-log">
-          <li><button class="renew-open" type="button" aria-haspopup="dialog" aria-controls="renew"><span>공지</span><strong>홈페이지 리뉴얼 및 게임 정보 안내</strong></button></li>
+          <li><button class="renew-open" type="button" aria-controls="renew"><span>공지</span><strong>홈페이지 리뉴얼 및 게임 정보 안내</strong></button></li>
           <li><a href="archive.html#notice-record"><span>공지</span><strong>2.0 덕배서버 이용 안내</strong></a></li>
           <li><a href="archive.html#patch-014"><span>패치 0.1.4</span><strong>잿바람 수풀 탐사 기록 추가</strong></a></li>
         </ul>
@@ -172,19 +173,6 @@
     </div>
   </section>
 </main>
-<dialog id="renew" aria-labelledby="renew-title" aria-describedby="renew-desc">
-  <form method="dialog">
-    <button class="renew-x" type="submit" aria-label="공지 닫기"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path d="m4 4 16 16M20 4 4 20"/></svg></button>
-    <div class="blade" aria-hidden="true"><img src="crest.svg" width="66" height="66" alt=""></div>
-    <p class="renew-label">2.0 덕배서버 공지</p>
-    <h2 id="renew-title">홈페이지 리뉴얼 공사 중입니다.</h2>
-    <p id="renew-desc"><strong>아이템 정보와 인챈트, 합성 정보</strong>는<br> 실제 게임과 무관합니다.</p>
-    <div class="renew-actions">
-      <button type="submit" class="btn btn-ghost" value="today">오늘 하루 보지 않기</button>
-      <button type="submit" class="btn btn-primary" value="ok" autofocus>확인</button>
-    </div>
-  </form>
-</dialog>
 <footer id="site-footer"></footer>
 </body>
 </html>

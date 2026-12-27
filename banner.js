@@ -38,7 +38,7 @@
 
   function canRotate() {
     return !pinned && !motion.matches && !root.hasAttribute(introAttribute) && inView
-      && !document.querySelector("#renew[open]") && !hovered.size && !hero.contains(document.activeElement) && !document.hidden && !unavailable.size;
+      && !hovered.size && !hero.contains(document.activeElement) && !document.hidden && !unavailable.size;
   }
 
   function schedule() {
@@ -158,13 +158,7 @@
     }, { threshold: [.26] }).observe(hero);
   }
 
-  document.querySelector('#renew')?.addEventListener('close', schedule);
   async function enter() {
-    const notice = document.querySelector('#renew');
-    if (notice?.open) {
-      notice.addEventListener('close', enter, {once: true});
-      return;
-    }
     busy = true;
     const frame = stage.getBoundingClientRect();
     if (frame.top < window.innerHeight && frame.bottom > 0 && !motion.matches && !document.hidden) {
