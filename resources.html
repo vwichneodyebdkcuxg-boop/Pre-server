@@ -1,17 +1,33 @@
 <!doctype html>
 <html lang="ko"><head>
 <meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>자료실 | 2.0 덕배서버</title><meta name="description" content="2.0 덕배서버의 자료 제공 현황을 확인하세요.">
-<link rel="stylesheet" href="site.css?v=9"><link rel="stylesheet" href="journal.css?v=9"><script src="site-shell.js?v=14" defer></script><link rel="stylesheet" href="motion.css?v=9">
+<title>다운로드 안내 | 2.0 덕배서버</title><meta name="description" content="2.0 덕배서버 게임 클라이언트 다운로드와 업데이트 자료 안내입니다.">
+<link rel="stylesheet" href="site.css?v=9"><link rel="stylesheet" href="journal.css?v=9"><script src="site-shell.js?v=15" defer></script><link rel="stylesheet" href="motion.css?v=9">
 <link rel="stylesheet" href="downloads.css?v=9">
 <script defer src="motion.js?v=9"></script>
 <link rel="stylesheet" href="regalia.css?v=11">
 <link rel="icon" href="crest.svg" type="image/svg+xml">
 <script defer src="notice.js?v=11"></script>
 <style>
-  .jr-content {padding-top:clamp(10px,1.5vw,22px)}
+  .jr-content:has(.client-files) {padding-top:clamp(10px,1.5vw,22px)}
   .download-card-heading {justify-content:space-between}
   .download-card {grid-template-columns:minmax(0,1fr)}
+  .jr-panel.client-files {padding-block:10px 16px}
+  .client-files h2 {margin-bottom:14px}
+  .client-files p {font-size:.95rem}
+  .client-files .client-filename {display:flex;align-items:baseline;gap:3px 14px;flex-wrap:wrap;font-size:1.07rem;font-weight:750;margin-bottom:4px}
+  .client-filename span {color:var(--gold);font-size:.93rem;white-space:nowrap}
+  .client-links {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.2vw,16px);margin-top:20px;max-width:816px}
+  .client-links .btn {min-height:54px;padding:10px 6px;gap:10px}
+  @media (min-width:741px) and (max-height:920px) {
+    .client-files p,.client-links {max-width:min(816px,calc(100% - 375px))}
+  }
+  @media (max-width:740px), (max-width:1080px) and (max-height:920px) {
+    .client-links {grid-template-columns:repeat(2,minmax(0,1fr));margin-top:14px}
+    .client-links .btn {font-size:.95rem;min-height:48px;gap:8px}
+    .client-files .client-filename {font-size:.98rem}
+    .client-files p {font-size:.89rem}
+  }
   @media (max-width:740px) and (max-height:810px) {
     .jr-intro-resources {min-height:clamp(112px,calc(100svh - 514px),292px)}
     .jr-intro-resources .jr-intro-inner {padding-block:6px 11px}
@@ -19,7 +35,9 @@
     .jr-intro-resources h1::after {margin-top:10px}
   }
   @media (max-width:740px) and (max-height:712px) {
-    .jr-intro-resources .jr-intro-inner p {font-size:.87rem}
+    .jr-intro-resources .jr-intro-inner p {display:none}
+    .client-files h2 {margin-bottom:9px}
+    .client-links {margin-top:9px}
   }
 </style>
 </head>
@@ -28,15 +46,26 @@
   <picture aria-hidden="true"><source media="(max-width: 690px)" srcset="resources-small.webp"><img class="jr-art" src="resources.webp" width="1536" height="1024" alt="" fetchpriority="high"></picture>
   <div class="site-wrap jr-intro-inner">
     <a class="jr-home" href="index.html">홈으로</a>
-    <h1>자료실</h1>
-    <p>현재 게임 클라이언트는 배포하지 않습니다.</p>
+    <h1>다운로드 안내</h1>
+    <p>게임 클라이언트와 업데이트 자료를 확인하세요.</p>
   </div>
 </header>
 
 <div class="site-wrap jr-content">
 
+<section class="jr-panel client-files" aria-labelledby="client-title">
+  <h2 id="client-title">게임 클라이언트</h2>
+  <p class="client-filename">2.0 덕배서버.7z <span>1.59 GB</span></p>
+  <p>한 곳에서만 받으세요. 다운로드가 시작되지 않으면 다른 번호를 선택하세요.</p>
+  <div class="client-links">
+    <a class="btn btn-primary" href="https://attach.mail.daum.net/bigfile/v1/urls/d/r7QGLSpGqqdv5njtDOpLs-P8lUA/3s5y8duPFsF7XOnhrJ7UlQ" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-label="클라이언트 다운로드 1번, Daum 새 창"><span class="download-icon" aria-hidden="true"></span>다운로드 1</a>
+    <a class="btn btn-ghost" href="https://attach.mail.daum.net/bigfile/v1/urls/d/PBkwBppzTjl60ta68r_ayfUOQlc/3s5y8duPFsE_q66P5SZjew" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-label="클라이언트 다운로드 2번, Daum 새 창"><span class="download-icon" aria-hidden="true"></span>다운로드 2</a>
+    <a class="btn btn-ghost" href="https://attach.mail.daum.net/bigfile/v1/urls/d/dw7PkkXrk3qzriO8fZCVics7Isc/3s5y8duPFsELitV9zQa3FQ" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-label="클라이언트 다운로드 3번, Daum 새 창"><span class="download-icon" aria-hidden="true"></span>다운로드 3</a>
+    <a class="btn btn-ghost" href="https://attach.mail.daum.net/bigfile/v1/urls/d/hWnHzalja9BUhe3k_0E7K3vlEpQ/3s5y8duPFsGcmhBf8zjVTw" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-label="클라이언트 다운로드 4번, Daum 새 창"><span class="download-icon" aria-hidden="true"></span>다운로드 4</a>
+  </div>
+</section>
 <section class="jr-panel" aria-labelledby="downloads-title" data-reveal>
-  <h2 id="downloads-title">자료 제공 현황</h2>
+  <h2 id="downloads-title">추가 자료</h2>
   <ul class="download-grid">
     <li class="download-card">
       <div class="download-card-heading">
