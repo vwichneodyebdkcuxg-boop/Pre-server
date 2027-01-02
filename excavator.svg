@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 76" fill="none" stroke="#100900" stroke-width="2.2" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="paint" x2="0" y2="100%">
+      <stop stop-color="#fff776"/><stop offset=".46" stop-color="#ffd200"/><stop offset="1" stop-color="#f80"/>
+    </linearGradient>
+  </defs>
+  <path d="M38 45 61 5l7-1 19 41-5 3-18-29-15 33Z" fill="url(#paint)"/>
+  <path d="m54 27 9-16m7 4 11 27" stroke="white" stroke-width="2"/>
+  <path d="M84 41q14 24-19 22l-6-5q15-2 19-14Z" fill="url(#paint)"/>
+  <path d="M5 51V37l15-1 4-17h18l9 19v12z" fill="url(#paint)"/>
+  <path d="m27 23-2 14h19l-6-14Z" fill="#13344b"/>
+  <path d="m28 32 6-7" stroke="#bff4ff" stroke-width="3"/>
+  <path d="M10 41h9m-9 4h9m6 0h7"/>
+  <rect x="5" y="53" width="51" height="16" rx="8" fill="#211e16" stroke="#ffcb00" stroke-width="3"/>
+  <g fill="#ffca00"><circle cx="14" cy="61" r="5"/><circle cx="30" cy="61" r="5"/><circle cx="46" cy="61" r="5"/></g>
+  <circle cx="64" cy="10" r="3" fill="white"/>
+  <path d="m58 70 9-5 7 2 6-4 16 7Z" fill="#fa0" stroke="none"/>
+</svg>

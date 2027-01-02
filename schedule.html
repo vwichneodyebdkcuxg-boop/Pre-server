@@ -6,14 +6,14 @@
 <meta name="theme-color" content="#000000">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <title>보스 정보 | 2.0 덕배서버</title>
-<meta name="description" content="2.0 덕배서버 보스 정보. 플레이에 도움을 줄 유용한 보스 정보입니다.">
+<meta name="description" content="2.0 덕배서버 보스 정보 페이지는 리뉴얼 중입니다.">
 <link rel="stylesheet" href="site.css?v=9">
 <link rel="stylesheet" href="motion.css?v=9">
 <link rel="stylesheet" href="records.css?v=9">
 <script defer src="site-shell.js?v=9"></script>
 <script defer src="motion.js?v=9"></script>
-<script defer src="records.js?v=9"></script>
 <link rel="stylesheet" href="regalia.css?v=11">
+<link rel="stylesheet" href="opening.css?v=16">
 <link rel="icon" href="crest.svg" type="image/svg+xml">
 <script defer src="notice.js?v=11"></script>
 </head>
@@ -25,12 +25,18 @@
     <div class="site-wrap records-heading">
       <a class="back-home" href="index.html">홈으로</a>
       <h1>보스 정보</h1>
-      <p>플레이에 도움을 줄 유용한 보스 정보입니다.</p>
-      <div class="rules-note">모든 보스는 출현시간 랜덤 입니다. 모든 보스는 캐시 를 드랍합니다.</div>
+      <p hidden>플레이에 도움을 줄 유용한 보스 정보입니다.</p>
+      <div class="rules-note" hidden>모든 보스는 출현시간 랜덤 입니다. 모든 보스는 캐시 를 드랍합니다.</div>
     </div>
   </header>
   <nav class="records-switch" aria-label="게임 정보"><div class="site-wrap"><a href="item.html">아이템 정보</a><a href="schedule.html" aria-current="page">보스 정보</a><a href="enchant.html">인챈트 정보</a></div></nav>
-  <div class="site-wrap records-body">
+  <section class="records-renovation" aria-labelledby="renovation-title">
+    <div class="remodel-note">
+      <div class="remodel-seal"><img src="excavator.svg" alt="리뉴얼 공사중" width="86" height="68"></div>
+      <h2 id="renovation-title">리뉴얼중입니다.</h2>
+      <a href="index.html" class="btn btn-ghost">홈으로 돌아가기</a>
+    </div>
+    <div class="site-wrap records-body" aria-hidden="true" inert style="filter:blur(7px)">
     <div id="lookup" hidden>
       <div class="group-picks" role="group" aria-label="보스 분류"><button type="button" data-scope="all" aria-pressed="true">전체</button><button type="button" data-scope="normal" aria-pressed="false">일반 보스</button><button type="button" data-scope="tower" aria-pressed="false">오만의 탑 보스</button><button type="button" data-scope="elite" aria-pressed="false">최상급 보스</button></div>
       <form class="lookup-form" role="search">
@@ -90,7 +96,8 @@
       <div class="no-match" hidden><p>조건에 맞는 항목이 없습니다.</p><button type="button" class="btn btn-ghost">전체 보기</button></div>
     </div>
     <a class="back-top" href="#main" aria-label="맨 위로"><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M5 12l7-7 7 7M12 5v16"/></svg></a>
-  </div>
+    </div>
+  </section>
 </main>
 <footer id="site-footer"></footer>
 </body></html>

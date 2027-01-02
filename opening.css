@@ -1,0 +1,193 @@
+/* Game information stays in place while the previous tables are out of use. */
+.records .records-hero {min-height:clamp(190px,19vw,315px)}
+.records .records-heading {min-height:0;padding-block:16px}
+.records-renovation {
+  position:relative;isolation:isolate;overflow:hidden;overflow:clip;
+  display:grid;place-items:center;min-height:clamp(320px,43vh,485px);
+}
+.records-renovation .records-body {
+  position:absolute;inset:0;overflow:hidden;overflow:clip;
+  pointer-events:none;user-select:none;opacity:.66;z-index:-2;
+}
+.records-renovation .back-top,.records-renovation .renew-reminder {display:none}
+.records-renovation::before {
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:radial-gradient(ellipse 49% 78% at 50% 50%,#000e 12%,transparent 100%),
+    linear-gradient(transparent 63%,#000);
+}
+.remodel-note {text-align:center;padding:22px 12px}
+.remodel-seal {display:flex;align-items:center;justify-content:center;gap:16px}
+.remodel-seal::before,.remodel-seal::after {
+  content:"";width:clamp(50px,13vw,140px);height:6px;
+  background:linear-gradient(90deg,transparent,#ffd400);
+  clip-path:polygon(0 50%,calc(100% - 8px) 38%,calc(100% - 4px) 0,100% 50%,calc(100% - 4px) 100%,calc(100% - 8px) 62%);
+}
+.remodel-seal::after {transform:scaleX(-1)}
+.remodel-seal img {filter:drop-shadow(0 0 18px #ffb0004a)}
+#renovation-title {
+  font:800 clamp(2rem,5vw,3.75rem)/1.35 var(--head-font);
+  text-shadow:0 2px 12px #000,0 0 25px #000;letter-spacing:-.06em;margin:6px 0 27px;
+}
+.remodel-note .btn {min-width:180px}
+.home-catalog a small .works-symbol {
+  position:static;display:inline-block;inset:auto;z-index:auto;width:24px;height:20px;
+  opacity:1;object-fit:contain;transform:none;filter:none;vertical-align:-.27em;margin-right:3px;
+}
+@media(max-width:690px) {
+  .records .records-hero {min-height:142px}
+  .records .records-heading {padding-block:7px}
+  .records .records-heading h1 {font-size:2.18rem;margin-block:0 7px}
+  .records-renovation {min-height:clamp(225px,36svh,335px)}
+  .remodel-seal img {width:64px;height:50px}
+  #renovation-title {margin-bottom:18px}
+  .remodel-note .btn {min-height:44px;font-size:.88rem}
+}
+@media(max-height:580px) {
+  .records .records-hero {min-height:105px}
+  .records .records-heading {padding-block:6px}
+  .records .records-heading h1 {font-size:1.9rem;margin-block:0}
+  .records .records-heading h1::after {display:none}
+  .records-renovation {min-height:215px}
+}
+
+/* Reserve space for the separate, fixed renewal notice on short screens. */
+@media(max-width:1110px) and (max-height:835px) {
+  .records:has(#renew:not([hidden])) .records-renovation {
+    min-height:clamp(218px,calc(100svh - var(--notice-height,170px) - 360px),335px);
+  }
+  .records:has(#renew:not([hidden])) .remodel-seal img {width:62px;height:49px}
+  .records:has(#renew:not([hidden])) #renovation-title {margin-bottom:15px;font-size:clamp(1.85rem,4.5vw,2.7rem)}
+}
+@media(max-height:770px) and (max-width:1110px) {
+  .records .records-hero {min-height:116px}
+  .records .records-heading {padding-block:6px}
+  .records .records-heading h1 {font-size:1.9rem;margin-block:0}
+  .records .records-heading h1::after {display:none}
+  .records .remodel-note {padding-block:10px}
+  .records:has(#renew:not([hidden])) .records-renovation {min-height:186px}
+}
+@media(max-height:610px) and (max-width:1110px) {
+  .records:has(#renew:not([hidden])) #renew {max-height:26dvh}
+  .records .records-hero {min-height:90px}
+}
+
+/* The intro has finished when this top-layer dialog opens. */
+html:has(#opening[open]) {overflow:hidden}
+body:has(#opening[open]) :is(#renew,.renew-bell) {visibility:hidden;pointer-events:none}
+.home-log .opening-open span::before {
+  display:inline-block;content:"";width:6px;height:6px;rotate:45deg;
+  margin:0 8px 3px 1px;background:#fff455;box-shadow:0 0 9px #ffad00;
+}
+#opening {
+  position:fixed;inset:0;margin:auto;padding:0;
+  width:min(680px,calc(100% - 28px));max-width:none;
+  max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);
+  overflow:auto;overscroll-behavior:contain;
+  background:#000;color:#fff;border:2px solid #ffd000;border-image:var(--gilt) 1;
+  box-shadow:0 28px 100px #000,0 0 48px #ff8c002b;
+}
+#opening:not([open]) {display:none}
+#opening::backdrop {background:rgb(0 0 0/.73);backdrop-filter:blur(4px)}
+#opening form {position:relative;isolation:isolate;margin:0;overflow:hidden}
+#opening form::before {
+  content:"";position:absolute;inset:6px;pointer-events:none;z-index:1;
+  border:1px solid #ffcf0066;clip-path:var(--cut);
+  background:linear-gradient(135deg,#ffd400 8px,transparent 9px) left top,
+    linear-gradient(225deg,#ffd400 8px,transparent 9px) right top,
+    linear-gradient(45deg,#ffd400 8px,transparent 9px) left bottom,
+    linear-gradient(-45deg,#ffd400 8px,transparent 9px) right bottom;
+  background-repeat:no-repeat;background-size:20px 20px;
+}
+.opening-art {
+  min-height:clamp(168px,32vw,238px);display:flex;flex-direction:column;justify-content:center;
+  padding:32px 0 20px 7%;
+  background:linear-gradient(to top,black,transparent 30%),
+    linear-gradient(90deg,#000c,transparent 67%),url("ember-poster.webp") 50% 51%/cover;
+}
+.opening-art p {
+  display:flex;align-items:center;gap:8px;color:var(--gold);
+  font:800 clamp(.95rem,2.9vw,1.36rem)/1.5 var(--head-font);letter-spacing:.01em;
+  text-shadow:0 1px 5px #000;
+}
+#opening-title {
+  font:800 clamp(1.74rem,7vw,3.4rem)/1.26 var(--head-font);letter-spacing:-.065em;
+  margin-top:9px;text-shadow:0 1px 6px #000,0 3px 30px #000;
+}
+.opening-hours {
+  margin-top:10px;color:#fff;font:650 clamp(.8rem,2.9vw,1.18rem)/1.45 var(--body-font);
+  text-shadow:0 1px 4px #000,0 0 8px #000;letter-spacing:.01em;
+}
+.opening-x {
+  position:absolute;right:12px;top:12px;display:grid;place-items:center;
+  border:none;width:44px;height:44px;background:#0009;color:#fff;
+}
+.opening-x:hover {color:var(--gold)}
+.opening-rule {
+  display:grid;place-items:center;position:relative;
+  width:92%;height:1px;margin:auto;background:var(--edge);
+}
+.opening-rule::before,.opening-rule i {
+  content:"";position:absolute;width:20px;height:20px;transform:rotate(45deg);
+  background:#000;border:1px solid #ffdd00;box-shadow:0 0 23px #ff8d00ad;
+}
+.opening-rule i {width:12px;height:12px;background:linear-gradient(125deg,#fff,#ffba00 46%,#e33400);border:none}
+#opening-times {
+  display:grid;grid-template-columns:1fr 1fr;position:relative;text-align:center;
+  padding:clamp(28px,5vw,38px) 3% clamp(24px,4vw,32px);background:radial-gradient(ellipse 50% 100% at 50% 0,#ff7b001f,transparent);
+}
+#opening-times::before {
+  content:"";position:absolute;inset:13% auto 13% 50%;width:1px;
+  background:linear-gradient(transparent,#ffb300,#fff386,#ffb300,transparent);
+}
+#opening-times time {
+  display:block;font:800 clamp(1.1rem,4.9vw,2.24rem)/1.1 var(--head-font);
+  color:var(--gold);white-space:nowrap;letter-spacing:-.05em;
+}
+#opening-times b {
+  display:inline-block;padding:0 .03em 0 0;vertical-align:-.04em;
+  font:700 clamp(3.4rem,14vw,6.9rem)/.84 Georgia,"Times New Roman",serif;
+  color:#ffdf19;background:linear-gradient(#fff, #fff675 25%, #ffc400 59%, #ff7e00 91%);
+  background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 0 15px #ff930040);
+}
+#opening-times strong {
+  display:block;margin-top:12px;font:800 clamp(1.3rem,5.1vw,2.35rem)/1.35 var(--head-font);letter-spacing:-.04em;
+}
+.opening-actions {
+  margin:0 7%;padding:18px 0 28px;display:flex;align-items:center;justify-content:space-between;
+  gap:8px;border-top:1px solid #ffcb0070;
+}
+.opening-actions label {
+  display:flex;align-items:center;gap:9px;min-height:44px;font-size:clamp(.82rem,2.45vw,1rem);font-weight:650;cursor:pointer;
+}
+.opening-actions input {width:19px;height:19px;margin:0;accent-color:var(--gold);cursor:pointer}
+#opening .btn {min-width:34%;min-height:50px;font-size:1.1rem}
+@media(max-width:520px) {
+  .opening-art {background-image:linear-gradient(to top,black,transparent 30%),linear-gradient(90deg,#000b,transparent 75%),url("ember-poster-small.webp")}
+  .opening-art p img {width:27px;height:29px}
+  .opening-x {top:8px;right:8px}
+  .opening-actions {padding:12px 0 20px}
+  .opening-actions label {gap:5px}
+  .opening-actions input {width:17px;height:17px}
+  #opening .btn {min-height:44px;font-size:.95rem;padding:6px 10px}
+}
+@media(max-height:560px) {
+  .opening-art {min-height:0;padding-block:9px 15px}
+  .opening-hours {margin-top:3px;font-size:.8rem}
+  .opening-art p {font-size:.9rem}
+  .opening-art p img {height:21px;width:20px}
+  #opening-title {font-size:1.8rem;margin-top:3px}
+  #opening-times {padding-block:16px}
+  #opening-times time {font-size:1.3rem}
+  #opening-times b {font-size:3.2rem}
+  #opening-times strong {font-size:1.3rem;margin-top:6px}
+  .opening-actions {padding:8px 0 14px}
+  #opening .btn {min-height:42px;padding-block:6px}
+}
+@media(prefers-reduced-motion:no-preference) {
+  #opening[open] {animation:opening-arrive .36s ease-out}
+  #opening[open]::backdrop {animation:opening-fade .3s ease-out}
+  @keyframes opening-arrive {from {opacity:0;transform:translateY(12px) scale(.97)}}
+  @keyframes opening-fade {from {opacity:0}}
+}
+@media(forced-colors:active) {#opening-times b {-webkit-text-fill-color:currentColor}}
